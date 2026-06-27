@@ -1,0 +1,64 @@
+# Cluster 09 — Index Inclusion / Rebalancing Mechanical Flows & Downward-Sloping Demand
+# Direct OA PDF links (one per line where available). Paywalled items note ScienceDirect + an OA substitute.
+
+# 1. Shleifer (1986) Do Demand Curves for Stocks Slope Down? — JF 41(3)
+https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=5b3ddb558ed3612b6f849bd632f027f5e78f9dcd
+https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.1986.tb04518.x
+
+# 2. Harris & Gurel (1986) Price and Volume Effects S&P 500 List — JF 41(4) [abstract OA; full text likely paywalled]
+https://ideas.repec.org/a/bla/jfinan/v41y1986i4p815-29.html
+https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.1986.tb04550.x
+
+# 3. Wurgler & Zhuravskaya (2002) Does Arbitrage Flatten Demand Curves? — J. Business 75(4)
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=235182
+https://www.jstor.org/stable/10.1086/341636
+
+# 4. Petajisto (2009) Why Do Demand Curves for Stocks Slope Down? — JFQA [author OA]
+https://www.petajisto.net/papers/petajisto%202009%20jfqa%20-%20demand%20curves.pdf
+
+# 5. Gabaix & Koijen (2021) Inelastic Markets Hypothesis — NBER WP 28967 [OA]
+https://www.nber.org/system/files/working_papers/w28967/w28967.pdf
+https://www.nber.org/papers/w28967
+
+# 6. Haddad, Moreira & Muir (2025) Market Macrostructure — NBER WP 33434 [OA]
+https://www.nber.org/system/files/working_papers/w33434/w33434.pdf
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5122153
+
+# 7. Greenwood & Sammon (2025) The Disappearing Index Effect — JF 80(2) / NBER WP 30748 [OA]
+https://www.nber.org/system/files/working_papers/w30748/w30748.pdf
+https://www.hbs.edu/ris/Publication%20Files/23-025_563e45c6-df92-4d9c-ae05-608d4d0acab1.pdf
+
+# 8. Petajisto (2011) The Index Premium and Its Hidden Cost — J. Empirical Finance 18(2) [author OA]
+https://www.petajisto.net/papers/petajisto%202011%20jef%20-%20hidden%20cost%20for%20index%20funds.pdf
+
+# 9. Harvey, Mazzoleni & Melone (2025) The Unintended Consequences of Rebalancing — NBER WP 33554 [OA, verified PDF]
+https://www.nber.org/system/files/working_papers/w33554/w33554.pdf
+https://www.nber.org/papers/w33554
+
+# 10. Pegoraro, Sammon & Shim (2026) Optimal Index-Linked Rebalancing with Anticipatory Trading — SSRN [free, login-gated]
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6772502
+
+# 11. Sammon & Shim (2025) Index Rebalancing and Stock Market Composition: Do Indexes Time the Market? — SSRN [free, login-gated]
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5080459
+
+# 12. Tasitsiomi (2025) On the Hidden Costs of Passive Investing — arXiv 2506.21775 [OA]
+https://arxiv.org/pdf/2506.21775
+https://arxiv.org/abs/2506.21775
+
+# 13. Raddatz, Schmukler & Williams (2017) The Benchmark Effect — JIE 108 [ScienceDirect paywalled; GWU/World Bank WP OA]
+https://www2.gwu.edu/~iiep/assets/docs/papers/2017WP/WilliamsIIEPWP2017-10.pdf
+https://www.sciencedirect.com/science/article/abs/pii/S0022199617300739
+
+# 14. Pandolfi & Williams (2019) Capital Flows and Sovereign Debt Markets — JFE 132(2) [ScienceDirect paywalled; author PDF OA]
+https://lorenzopandolfi.net/wp-content/uploads/2025/11/pandolfi_williams_2019.pdf
+https://www.sciencedirect.com/science/article/abs/pii/S0304405X18302976
+
+# 15. Benchmark Effects from Inclusion of Chinese A-Shares in MSCI EM — Economics Letters [PAYWALLED / ScienceDirect-only, no OA found]
+https://www.sciencedirect.com/science/article/abs/pii/S016517652200180X
+
+# 16. Arslanalp, Drakopoulos, Goel & Koepke (2020) Benchmark-Driven Investments in EM Bond Markets — IMF WP 20/192 [OA]
+https://www.imf.org/-/media/files/publications/wp/2020/english/wpiea2020192-print-pdf.pdf
+https://www.imf.org/en/Publications/WP/Issues/2020/09/25/Benchmark-Driven-Investments-in-Emerging-Market-Bond-Markets-Taking-Stock-49740
+
+# 17. IMF GFS Note 2021/004 Drivers of Emerging Market Bond Flows and Prices [OA]
+https://www.imf.org/-/media/Files/Publications/gfs-notes/2021/English/GFSNEA2021004.ashx

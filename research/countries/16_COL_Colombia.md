@@ -1,0 +1,84 @@
+# Colombia (COL) — Gravity Country Dossier
+
+*Scope: Colombia-only capital-flow microstructure + country-specific empirical literature. Global/methodology canon (push-pull surveys, Diebold-Yilmaz, carry, ETF/order-flow theory) lives in the global clusters and is deliberately NOT repeated here.*
+
+---
+
+## 1. Market structure (foreigner view)
+
+**FX — peso (COP), free float since Sept 1999.** Colombia runs a floating exchange rate under inflation targeting; Banco de la República (BanRep) intervenes only via **rules-based, pre-announced mechanisms**, not a level target. Intervention toolkit historically: (a) discretionary "dirty" intervention (2004–07), (b) **pre-announced daily USD auctions** (introduced 2008), (c) **volatility-triggered put/call option auctions**, and (d) **USD-settled NDFs and FX swaps** — most visibly the program selling **USD 1bn/month of NDFs in March–May 2020** to relieve COVID-era pressure. The COP is a **fully convertible, mostly onshore-traded currency**; there is no formal multiple-rate regime. An **offshore NDF market exists and has become structurally important**: since 2024 foreign investors increasingly take TES exposure synthetically through the **peso NDF / TES-NDF** market rather than buying cash bonds, so the NDF book is now a leading read on foreign positioning (offshore NDF balances ballooned through 2025–26). Onshore vs offshore COP can diverge around stress and capital-flow surges.
+
+**Capital controls (historical, important for backtests of older data):** Colombia is one of the canonical emerging-market capital-control laboratories. A **40% unremunerated reserve requirement (URR)** on FX portfolio/debt inflows was imposed May 2007 and dismantled in Oct 2008; an earlier URR ran in the 1990s. There is currently **no URR**, but a withholding-tax regime on portfolio income and registration requirements remain. Foreign portfolio investment must be channelled through a **local administrator/custodian and registered with BanRep** (the *inversión de portafolio* registry) — this registration is the backbone of the official flow statistics.
+
+**Equity — Bolsa de Valores de Colombia (bvc; now part of nuam exchange with Chile & Peru).** No statutory foreign-ownership ceiling for listed equities (sector-specific limits exist in defence/media). Main benchmark is the **MSCI COLCAP** (rebranded from the old bvc COLCAP in 2022; ~20–25 most-liquid names, free-float + investability screened). The market is **small and concentrated** — total market cap broadly in the **~USD 100–130bn** range, dominated by Ecopetrol, Bancolombia, the Grupo Aval / GEA (Grupo SURA, Nutresa, Grupo Argos) cluster and ISA. **Liquidity is thin and free float low**, which is exactly why JPMorgan/MSCI index-weight changes move prices hard. US-listed access: **iShares MSCI Colombia ETF** historically traded as **GXG/COLO** (Global X), with a local-listed **iShares COLCAP fund (ICOLCAP)** on the bvc.
+
+**Government bonds — TES (Títulos de Tesorería, Class B, COP fixed-rate + UVR inflation-linked).** Foreign access is open; nonresidents buy onshore TES through local custodians or synthetically via NDFs. **TES are a heavyweight in JPMorgan's GBI-EM Global Diversified** (and in the broader GBI-EM family) — the **March 2014 JPMorgan re-weighting roughly doubled Colombia's index weight and is the single most important structural event** in the foreign-bond-demand history (≈USD 9bn of expected inflows materialised in 2014). Colombia is also tracked by a dedicated **GBI-EM Colombia sub-index** and the **Global X GXTESCOL** TES ETF. Foreign holdings of TES rose from near-zero pre-2014 to roughly **a quarter of the local TES stock** by the late 2010s (peaked ~USD 25bn nominal; share has oscillated ~22–28%, with foreigners and pension funds (AFPs) the two dominant marginal buyers). Index membership ⇒ **mechanical, calendar-driven flow** is a real feature here.
+
+---
+
+## 2. Foreign-flow data sources
+
+- **TES foreign holdings (the cleanest flow signal): Oficina de Investigación Económica / IRC – Infraestructura de Datos.** The debt office portal **www.irc.gov.co → Deuda Pública → Tenedores de TES** publishes the holder breakdown of domestic TES (foreigners, pension funds/AFP, banks, FICs, etc.). This is the best single foreign-flow source for Colombia.
+- **BanRep – Purchases/Sales of TES and Foreign Currency + TES Holdings.** Monthly BanRep release (`banrep.gov.co/en/news/purchases-sales-tes-foreign-exchange-<month>-<year>`) on central-bank TES transactions and holdings.
+- **BanRep – Balance of Payments / portfolio investment & the FX-registry (*inversión de portafolio*) statistics.** Official registered portfolio inflows/outflows by instrument (equity vs debt).
+- **BanRep Financial Markets Report ("Reporte de Mercados Financieros") + Report of the Board to Congress.** Quarterly boxes specifically on foreign-investor participation in TES and in the **stock market** (e.g. Financial Markets Report Q2-2024 *Box 3: Foreign Investors' Participation in the Colombian Stock Market*; March-2024 Board Report *Box 2* on foreign trends + AFPs as stabilising agents).
+- **Equity foreign net-buy: bvc (nuam) trading statistics.** Exchange publishes participation-by-investor-type; foreign vs local institutional flow is reported in bvc/BanRep market reports.
+- **Ministerio de Hacienda – Dirección General de Crédito Público / Deuda Pública.** TES issuance, direct placements to foreign investors (e.g. the large direct TES sales to a foreign investor / PIMCO), and holder data; mirrors IRC.
+- **US-listed single-country ETFs (offshore demand proxy):** **GXG** and **COLO** (Global X MSCI Colombia ETF) for equity; **GXTESCOL** (Global X TES Colombia local GBI-EM) for bonds; **ICOLCAP** locally. ETF creation/redemption is a usable high-frequency foreign-equity-demand proxy.
+- **Offshore NDF positioning:** increasingly the marginal foreign-flow channel for bonds/FX; read via BanRep FX-market and derivatives statistics.
+
+---
+
+## 3. Country-specific drivers
+
+What empirically moves Colombian flows / COP / TES yields / equities:
+
+- **Oil (Brent / WTI).** Colombia is an oil exporter; **Ecopetrol dominates the equity index and oil dominates exports and the fiscal/external accounts**, so Brent is a first-order driver of COP, the COLCAP and the sovereign risk premium simultaneously.
+- **Index events (the strongest country-specific feature).** **JPMorgan GBI-EM re-weightings (esp. March 2014)** and any threat of removal drive large, calendar-mechanical TES flows; MSCI COLCAP reviews drive equity flows. The 2014 re-weighting alone is estimated to have permanently cut 10y TES yields by **~63–98 bps**.
+- **Rate differential / carry vs US (Fed funds).** High Colombian policy and TES yields (at times above Brazil/Turkey) pull foreign bond inflows; **TES and corporate-bond flows respond significantly to the domestic policy rate and to Fed hikes**; **equity flows, by contrast, are NOT sensitive to the domestic policy rate** (a robust empirical finding for Colombia).
+- **Investor composition matters.** **Foreign mutual funds are highly sensitive to global shocks (Fed funds, global financial conditions, sovereign risk, index composition); foreign pension funds are far less sensitive and act as a stabilising marginal buyer.** Local AFP pension funds are a structural domestic counterweight that absorbs foreign outflows.
+- **Sovereign risk (CDS / EMBI Colombia) and ratings.** Loss of investment grade (S&P/Fitch downgrades in 2021) and fiscal-rule/tax-reform news move yields and flows; post-2014 TES yields became **more sensitive to CDS and EMBI** as foreign share rose.
+- **Politics / fiscal.** Elections, tax-reform episodes and fiscal-rule credibility are recurrent flow catalysts (e.g. large 2025–26 foreign TES accumulation around the electoral cycle and direct placements).
+- **BanRep FX intervention regime.** Pre-announced USD auctions, option auctions and the **NDF program** shape COP volatility (interventions historically raised volatility more than they moved the level).
+
+---
+
+## 4. Key papers
+
+1. **How foreign participation in the Colombian local public debt market has influenced domestic financial conditions** — Jhonatan Pérez-Villalobos / BanRep authors, 2021. *Latin American Journal of Central Banking* (Vol. 2). Link: https://www.sciencedirect.com/science/article/pii/S2666143821000235 · OA: also in BIS Papers No.113 (https://www.bis.org/publ/bppdf/bispap113_f.pdf). Relevance **5/5**. Findings: (a) foreign TES share rose sharply after the 2014 GBI-EM re-weighting; (b) inflows reduced bond AND loan rates and raised loan supply; (c) local yields became more sensitive to CDS/EMBI post-inflow. Why it matters: direct evidence the index-driven foreign-flow channel transmits to the price we trade.
+
+2. **Effects of the 2014 J.P. Morgan index rebalancing on Colombian sovereign bond yields in local currency** — BanRep working paper (Borradores de Economía), ~2019. Link: https://www.banrep.gov.co/en/effects-2014-jp-morgan-index-rebalancing-colombian-sovereign-bond-yields-local-currency. Relevance **5/5**. Findings: the rebalancing plausibly caused a **permanent 63–98 bps fall in 10y TES yields**; transmission via increased foreign participation; expected ≈USD 9bn inflow ≈ realised. Why it matters: clean natural experiment quantifying a pure mechanical flow → yield elasticity — our event template.
+
+3. **The effects of foreign investor composition on Colombia's sovereign debt flows** — Fredy Gamboa-Estrada & Andrés Sánchez-Jabba, 2024. *International Economics* 178, S2110701724000301. Link: https://www.sciencedirect.com/science/article/abs/pii/S2110701724000301 · OA repo: https://repositorio.banrep.gov.co/server/api/core/bitstreams/2be9dddf-87cf-4ddf-80bf-52ca23b39b2c/content. Relevance **5/5**. Findings: foreign **mutual funds** highly sensitive to Fed funds, sovereign risk, index composition; foreign **pension funds** insensitive/stabilising. Why it matters: tells us which foreign-flow series is the high-beta predictor (mutual-fund flow) vs the noise (pension flow).
+
+4. **The role of investor participation on sovereign debt markets: evidence from an emerging economy** — BanRep authors, 2025. *Emerging Markets Review* 66, S1566014125000330. Link: https://ideas.repec.org/a/eee/ememar/v66y2025ics1566014125000330.html. Relevance **4/5**. Findings: investor-type participation shares carry information for TES pricing/liquidity; foreigners vs AFPs play asymmetric roles. Why it matters: holder-composition data (IRC) has predictive content for yields.
+
+5. **Portfolio Capital Flows in the Colombian Economy / Flujos de Capital de Portafolio en Colombia** — BanRep, *Ensayos sobre Política Económica (ESPE)* No.105, 2023. Link: https://banrep.gov.co/en/espe/portfolio-capital-flows-colombian-economy. Relevance **5/5**. Findings: by instrument — **TES & corporate-bond flows respond to domestic & foreign (Fed) rates; corporate-bond flows fall on Fed hikes; equity flows are NOT sensitive to the domestic policy rate**; fund flows most exposed to global risk aversion. Why it matters: instrument-level driver map = direct feature-selection guidance for the algo.
+
+6. **The Impact of Pre-Announced Day-to-Day Intervention on the Colombian Exchange Rate** — Juan José Echavarría, Luis F. Melo-Velandia, Santiago Téllez, Mauricio Villamizar, 2013/2018. BIS WP No.428; pub. *Empirical Economics* (2018) 55. Link: https://link.springer.com/article/10.1007/s00181-017-1299-1 · SSRN PDF: https://papers.ssrn.com/sol3/Delivery.cfm/work428.pdf?abstractid=2397679. Relevance **4/5**. Findings: pre-announced daily USD auctions (2008) had larger effect than 2004–07 dirty intervention; ~USD 1bn intervention ≈ 5.5% depreciation. Why it matters: quantifies BanRep's FX reaction function — a confound to net out of COP flow signals.
+
+7. **Are Capital Controls Effective in the 21st Century? The Recent Experience of Colombia** — Benedict Clements & Herman Kamil, 2009. IMF Working Paper WP/09/30. Link: https://www.imf.org/en/publications/wp/issues/2016/12/31/are-capital-controls-effective-in-the-21st-century-the-recent-experience-of-colombia-22665 · OA PDF: https://www.imf.org/external/pubs/ft/wp/2009/wp0930.pdf. Relevance **4/5**. Findings: 2007 URR reduced external borrowing but had **no significant effect on total non-FDI inflows** or on the COP level; **raised FX volatility**. Why it matters: pre-2009 Colombian flow/price data is contaminated by the URR — a structural-break flag for backtests.
+
+8. **An assessment of another decade of capital controls in Colombia: 1998–2008** — A. R. Mejía / Concha-Galindo-Rojas, 2011. *The Quarterly Review of Economics and Finance* 51, S1062976911000470. Link: https://www.sciencedirect.com/science/article/abs/pii/S1062976911000470. Relevance **3/5**. Findings: URR changed flow *composition* (toward longer maturities) more than total volume; effect on the peso weak. Why it matters: corroborates capital-control regime breaks and their (limited) flow impact.
+
+9. **Capital Flows and Financial Assets in Colombia: Recent Behaviour, Consequences and Challenges for the Central Bank** — Hernando Vargas / BanRep, 2009. Borradores de Economía No.502; BIS Papers No.44. Link: https://ideas.repec.org/p/bdr/borrec/502.html · OA: https://www.bis.org/publ/bppdf/bispap44i.pdf. Relevance **3/5**. Findings: maps the boom-era surge in portfolio inflows, asset-price effects, and the policy dilemma. Why it matters: foundational description of Colombia's flow → asset-price linkages and the policy reaction set.
+
+10. **The Effectiveness of FX Interventions: A Meta-Analysis** / **Effects of Monetary Policy on Capital Flows: A Meta-Analysis** — Mauricio Villamizar-Villegas et al., BanRep Borradores No.1132 / No.1204, ~2020–21. Links: https://ideas.repec.org/p/bdr/borrec/1132.html ; (meta-analysis of MP→capital flows). Relevance **3/5**. Findings: synthesises Colombian + EM evidence on the size/sign of intervention and rate effects on flows. Why it matters: prior distribution for our flow-response coefficients.
+
+11. **Effectiveness of FX Interventions and the Flimsiness of Exchange-Rate Expectations** — BanRep, Borradores No.1070, ~2019. Link: https://ideas.repec.org/p/bdr/borrec/1070.html. Relevance **3/5**. Findings: intervention's effect on COP works partly through expectations, which are unstable. Why it matters: caution that COP responses to flow are state-dependent.
+
+12. **The Impact of Foreign Exchange Intervention in Colombia: An Event-Study Approach** — Echavarría, Vásquez, Villamizar, *Ensayos sobre Política Económica*. Link: https://ideas.repec.org/a/col/000090/013295.html. Relevance **3/5**. Findings: event-study evidence that intervention moves the level/volatility of COP with modest, regime-dependent magnitude. Why it matters: methodology template for our COP event windows.
+
+13. **Capital controls and foreign exchange market intervention in Colombia** — BanRep authors, BIS Papers No.23 (ch.10). Link: https://ideas.repec.org/h/bis/bisbpc/23-10.html · OA: https://www.bis.org/publ/bppdf/bispap23.pdf. Relevance **2/5**. Findings: joint use of controls + intervention; only the *combination* (2008–10) produced a measurable depreciation. Why it matters: confirms the policy-confound structure to strip from COP flow signals.
+
+---
+
+## 5. ScienceDirect / paywalled queue
+
+- **How foreign participation in the Colombian local public debt market has influenced domestic financial conditions** — `S2666143821000235` (*Lat. Am. J. Central Banking*). **OA mirror available** via BIS Papers 113 (bispap113_f.pdf) — fetch from BIS, not SD.
+- **The effects of foreign investor composition on Colombia's sovereign debt flows** — `S2110701724000301` (*International Economics*). **OA mirror**: BanRep repository bitstream (see paper #3 URL).
+- **The role of investor participation on sovereign debt markets** — `S1566014125000330` (*Emerging Markets Review*). PAYWALLED (Elsevier); check BanRep Borradores for a working-paper version.
+- **An assessment of another decade of capital controls in Colombia 1998–2008** — `S1062976911000470` (*Quarterly Review of Economics & Finance*). PAYWALLED (Elsevier).
+- **The impact of pre-announced day-to-day interventions on the Colombian exchange rate** — Springer `10.1007/s00181-017-1299-1`. PAYWALLED; OA via SSRN work428 PDF and BIS WP 428.
+
+*Notes on uncertainty:* exact authorship of papers #1, #2, #4, #5 is inferred from BanRep portal titles, not a verified byline — confirm bylines before citing. Foreign-TES-share percentages (~22–28%) are approximate, drawn from BanRep/IRC reporting that fluctuates monthly. Market-cap figure (~USD 100–130bn) is an order-of-magnitude estimate. The 2025–26 NDF/foreign-buying surge figures come from press (Bloomberg Línea, La República, MinHacienda) and should be re-verified against IRC before use.

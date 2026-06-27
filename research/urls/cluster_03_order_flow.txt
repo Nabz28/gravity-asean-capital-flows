@@ -1,0 +1,16 @@
+https://faculty.georgetown.edu/evansm1/wpapers_files/orderflow.pdf	evans_lyons_2002_order_flow_exchange_rate_dynamics.pdf
+https://personal.lse.ac.uk/loud/flows.pdf	lou_2012_flow_based_explanation_return_predictability.pdf
+https://www.nber.org/system/files/working_papers/w28967/w28967.pdf	gabaix_koijen_inelastic_markets_hypothesis.pdf
+https://www.tarunramadorai.com/TarunPapers/froot_ramadorai.pdf	froot_ramadorai_2005_currency_returns_institutional_flows.pdf
+https://www.bis.org/publ/work405.pdf	menkhoff_sarno_schmeling_schrimpf_2016_dissecting_customer_currency_trades.pdf
+https://www.federalreserve.gov/pubs/ifdp/2005/830/revision/ifdp830r.pdf	berger_chaboud_etal_2008_order_flow_electronic_brokerage.pdf
+https://www.rba.gov.au/publications/rdp/2004/pdf/rdp2004-05.pdf	richards_2005_big_fish_small_ponds_asian_em.pdf
+https://people.duke.edu/~qc2/BA532/1985%20EMA%20Kyle.pdf	kyle_1985_continuous_auctions_insider_trading.pdf
+https://www.edegan.com/pdfs/Glosten%20Milgrom%20(1985)%20-%20Bid%20Ask%20and%20Transaction%20Prices%20in%20a%20Specialist%20Market%20with%20Heterogeneously%20Informed%20Trades.pdf	glosten_milgrom_1985_bid_ask_transaction_prices.pdf
+https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2014/04/0214.pdf	brandt_kavajecz_2004_price_discovery_treasury_orderflow.pdf
+https://www.banqueducanada.ca/wp-content/uploads/2010/08/hau_dunne_moore.pdf	dunne_hau_moore_2010_international_order_flows_equity_fx.pdf
+https://faculty.georgetown.edu/evansm1/wpapers_files/understandingv3.pdf	evans_lyons_2006_understanding_order_flow.pdf
+https://www.bankofcanada.ca/wp-content/uploads/2010/09/rime2.pdf	rime_sarno_sojli_2010_exchange_rate_forecasting_order_flow.pdf
+https://www.nber.org/system/files/working_papers/w27199/w27199.pdf	burnside_cerrato_zhang_2025_fx_order_flow_risk_factor.pdf
+https://www.nber.org/papers/w6687	froot_oconnell_seasholes_2001_portfolio_flows_international_investors.pdf
+https://arxiv.org/pdf/0809.0822	bouchaud_farmer_lillo_2009_how_markets_slowly_digest.pdf

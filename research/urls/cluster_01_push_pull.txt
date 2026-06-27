@@ -1,0 +1,14 @@
+https://mpra.ub.uni-muenchen.de/62770/1/MPRA_paper_62770.pdf	koepke_2019_survey.pdf
+https://www.nber.org/system/files/working_papers/w17351/w17351.pdf	forbeswarnock_2012_capitalflowwaves.pdf
+https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1364.pdf	fratzscher_2012_pushpull.pdf
+https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/wp/2015/_wp15127.pdf	ceruttiClaessensPuy_2015_knowingyourlender.pdf
+https://www.bis.org/publ/work661.pdf	ceruttiClaessensRose_2017_globalfinancialcycle.pdf
+https://www.nber.org/system/files/working_papers/w21162/w21162.pdf	rey_2015_dilemmanottrilemma.pdf
+https://www.nber.org/system/files/working_papers/w21722/w21722.pdf	mirandaagrippinoRey_2020_usmpgfc.pdf
+https://dspace.mit.edu/bitstream/handle/1721.1/144125/SSRN-id3554872.pdf?sequence=2&isAllowed=n	forbeswarnock_2021_wavesorripples.pdf
+https://www.federalreserve.gov/pubs/ifdp/2013/1081/ifdp1081.pdf	ahmedZlate_2013_bravenewworld.pdf
+https://documents1.worldbank.org/curated/en/876841468149666997/pdf/WPS6754.pdf	eichengreenGupta_2014_taperingtalk.pdf
+https://www.imf.org/external/pubs/ft/sdn/2014/sdn1409.pdf	sahay_2014_tapertantrum.pdf
+https://www.adb.org/sites/default/files/publication/29154/wp84-mercado-park-types-volatilities-capital-flows-0.pdf	mercadoPark_2011_developingasia.pdf
+https://www.econstor.eu/bitstream/10419/288216/1/IJFE_IJFE2687.pdf	koepkePaetzold_2024_capitalflowdata.pdf
+https://mpra.ub.uni-muenchen.de/63519/1/MPRA_paper_63519.pdf	koepke_2018_fedpolicyexpectations.pdf

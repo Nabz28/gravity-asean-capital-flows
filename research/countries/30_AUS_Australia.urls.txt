@@ -1,0 +1,5 @@
+https://www.rba.gov.au/publications/rdp/1996/pdf/rdp9601.pdf	gruen_1996_aud_termsoftrade.pdf
+https://www.rba.gov.au/publications/rdp/2015/pdf/rdp2015-12.pdf	chapman_2015_modelling_aud.pdf
+https://www.rba.gov.au/publications/bulletin/2021/mar/pdf/determinants-of-the-australian-dollar-over-recent-years.pdf	rba_2021_aud_determinants.pdf
+https://www.rba.gov.au/publications/bulletin/2017/jun/pdf/bu-0617-3-australian-capital-flows.pdf	rba_2017_australian_capital_flows.pdf
+https://www.rba.gov.au/publications/bulletin/2019/dec/pdf/how-do-global-financial-conditions-affect-australia.pdf	rba_2019_global_financial_conditions.pdf

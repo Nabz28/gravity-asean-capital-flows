@@ -1,0 +1,849 @@
+{
+  "_comment": "Gravity Y-side (dependent) symbols on TradingView. Per country, each of fx/y10/equity is a list of [symbol, exchange] candidates tried in order until one returns data. fx = USD cross (price of 1 unit FX move; EUR/GBP/AUD are quoted as XXXUSD so a RISE = local-ccy appreciation, others USDXXX so a rise = local depreciation \u2014 noted in 'fx_dir'). y10 = 10Y govt bond yield (%). equity = main composite index. daily bars.",
+  "countries": [
+    {
+      "code": "USA",
+      "fx_dir": "dxy",
+      "fx": [
+        [
+          "DXY",
+          "TVC"
+        ],
+        [
+          "DXY",
+          "CAPITALCOM"
+        ]
+      ],
+      "y10": [
+        [
+          "US10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "SPX",
+          "SP"
+        ],
+        [
+          "SPX",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "JPN",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDJPY",
+          "FX_IDC"
+        ],
+        [
+          "USDJPY",
+          "FX"
+        ]
+      ],
+      "y10": [
+        [
+          "JP10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "NI225",
+          "TVC"
+        ],
+        [
+          "NKY",
+          "TVC"
+        ],
+        [
+          "JP225",
+          "OANDA"
+        ]
+      ]
+    },
+    {
+      "code": "DEU",
+      "fx_dir": "xxxusd",
+      "fx": [
+        [
+          "EURUSD",
+          "FX_IDC"
+        ],
+        [
+          "EURUSD",
+          "FX"
+        ]
+      ],
+      "y10": [
+        [
+          "DE10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "DAX",
+          "XETR"
+        ],
+        [
+          "GER40",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "GBR",
+      "fx_dir": "xxxusd",
+      "fx": [
+        [
+          "GBPUSD",
+          "FX_IDC"
+        ],
+        [
+          "GBPUSD",
+          "FX"
+        ]
+      ],
+      "y10": [
+        [
+          "GB10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "UKX",
+          "TVC"
+        ],
+        [
+          "UK100",
+          "TVC"
+        ],
+        [
+          "UKX",
+          "SPREADEX"
+        ]
+      ]
+    },
+    {
+      "code": "FRA",
+      "fx_dir": "xxxusd",
+      "fx": [
+        [
+          "EURUSD",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "FR10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "CAC40",
+          "TVC"
+        ],
+        [
+          "FCHI",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "ITA",
+      "fx_dir": "xxxusd",
+      "fx": [
+        [
+          "EURUSD",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "IT10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "FTMIB",
+          "TVC"
+        ],
+        [
+          "FTSEMIB",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "CAN",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDCAD",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "CA10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "TSX",
+          "TSX"
+        ],
+        [
+          "SPTSX",
+          "TVC"
+        ],
+        [
+          "TSX",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "AUS",
+      "fx_dir": "xxxusd",
+      "fx": [
+        [
+          "AUDUSD",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "AU10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "XJO",
+          "ASX"
+        ],
+        [
+          "AS51",
+          "TVC"
+        ],
+        [
+          "AUS200",
+          "OANDA"
+        ]
+      ]
+    },
+    {
+      "code": "KOR",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDKRW",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "KR10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "KOSPI",
+          "TVC"
+        ],
+        [
+          "KS11",
+          "TVC"
+        ],
+        [
+          "KOSPI",
+          "KRX"
+        ]
+      ]
+    },
+    {
+      "code": "CHN",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDCNY",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "CN10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "000001",
+          "SSE"
+        ],
+        [
+          "SHCOMP",
+          "SSE"
+        ],
+        [
+          "SSEC",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "IND",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDINR",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "IN10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "NIFTY",
+          "NSE"
+        ],
+        [
+          "NIFTY",
+          "TVC"
+        ],
+        [
+          "SENSEX",
+          "BSE"
+        ]
+      ]
+    },
+    {
+      "code": "IDN",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDIDR",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "ID10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "COMPOSITE",
+          "IDX"
+        ],
+        [
+          "JKSE",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "BRA",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDBRL",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "BR10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "IBOV",
+          "BMFBOVESPA"
+        ],
+        [
+          "IBOV",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "MEX",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDMXN",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "MX10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "ME",
+          "BMV"
+        ],
+        [
+          "MEXBOL",
+          "BMV"
+        ]
+      ]
+    },
+    {
+      "code": "RUS",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDRUB",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "RU10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "IMOEX",
+          "MOEX"
+        ],
+        [
+          "IMOEX",
+          "TVC"
+        ],
+        [
+          "RTSI",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "TUR",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDTRY",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "TR10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "XU100",
+          "BIST"
+        ],
+        [
+          "XU100",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "SAU",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDSAR",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "SA10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "TASI",
+          "TADAWUL"
+        ],
+        [
+          "TASI",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "ZAF",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDZAR",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "ZA10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "SA40",
+          "TVC"
+        ],
+        [
+          "JALSH",
+          "JSE"
+        ]
+      ]
+    },
+    {
+      "code": "ARG",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDARS",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "AR10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "MERVAL",
+          "BCBA"
+        ],
+        [
+          "IMV",
+          "BCBA"
+        ],
+        [
+          "MERV",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "EMU",
+      "fx_dir": "xxxusd",
+      "fx": [
+        [
+          "EURUSD",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "DE10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "SX5E",
+          "TVC"
+        ],
+        [
+          "STOXX50E",
+          "TVC"
+        ],
+        [
+          "EU50",
+          "OANDA"
+        ]
+      ]
+    },
+    {
+      "code": "SGP",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDSGD",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "SG10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "STI",
+          "SGX"
+        ],
+        [
+          "STI",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "MYS",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDMYR",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "MY10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "FBMKLCI",
+          "MYX"
+        ],
+        [
+          "KLCI",
+          "MYX"
+        ]
+      ]
+    },
+    {
+      "code": "THA",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDTHB",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "TH10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "SET",
+          "SET"
+        ],
+        [
+          "SET",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "PHL",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDPHP",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "PH10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "PSEI",
+          "PSE"
+        ],
+        [
+          "PSEI",
+          "TVC"
+        ],
+        [
+          "PCOMP",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "VNM",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDVND",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "VN10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "VNINDEX",
+          "HOSE"
+        ],
+        [
+          "VNI",
+          "TVC"
+        ],
+        [
+          "VNINDEX",
+          "HNX"
+        ]
+      ]
+    },
+    {
+      "code": "TWN",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDTWD",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "TW10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "TAIEX",
+          "TWSE"
+        ],
+        [
+          "TWII",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "HKG",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDHKD",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "HK10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "HSI",
+          "HSI"
+        ],
+        [
+          "HSI",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "POL",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDPLN",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "PL10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "WIG20",
+          "GPW"
+        ],
+        [
+          "WIG20",
+          "TVC"
+        ]
+      ]
+    },
+    {
+      "code": "CHL",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDCLP",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "CL10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "CL30",
+          "TVC"
+        ],
+        [
+          "IPSA",
+          "BCS"
+        ]
+      ]
+    },
+    {
+      "code": "COL",
+      "fx_dir": "usdxxx",
+      "fx": [
+        [
+          "USDCOP",
+          "FX_IDC"
+        ]
+      ],
+      "y10": [
+        [
+          "CO10Y",
+          "TVC"
+        ]
+      ],
+      "equity": [
+        [
+          "COLCAP",
+          "BVC"
+        ],
+        [
+          "COLCAP",
+          "TVC"
+        ]
+      ]
+    }
+  ]
+}

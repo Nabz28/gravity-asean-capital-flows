@@ -1,0 +1,5 @@
+https://www.bis.org/publ/bppdf/bispap44k.pdf	bis_2008_hongkong_capitalflows.pdf
+https://www.hkma.gov.hk/media/eng/publication-and-research/research/china-economic-issues/CEI-200706.pdf	hkma_2007_AH_priceconvergence.pdf
+https://www.bayes.citystgeorges.ac.uk/__data/assets/pdf_file/0010/219988/125.-Rime-v2.pdf	cheung_rime_2014_offshoreRMB_microstructure.pdf
+https://www.legco.gov.hk/yr06-07/english/panels/fa/papers/facb1-657-1-e.pdf	legco_2007_HK_linkedexchangerate.pdf
+https://www.hkma.gov.hk/media/eng/publication-and-research/quarterly-bulletin/b202603/ra1.pdf	hkma_2025_hongkong_bondmarket.pdf

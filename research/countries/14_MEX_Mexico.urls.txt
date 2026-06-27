@@ -1,0 +1,10 @@
+https://www.frbsf.org/wp-content/uploads/wp2019-08.pdf	christensen_2019_bondflows_foreigners.pdf
+https://www.scielo.org.mx/pdf/rmef/v11n1/2448-6795-rmef-11-01-00055.pdf	remef_2016_mxn_riskpremium_determinants.pdf
+https://www.banxico.org.mx/publications-and-press/banco-de-mexico-working-papers/%7BF8CA5480-7ECD-5F73-E9BD-8868A6907E74%7D.pdf	banxico_mxn_exchangerate_riskpremium.pdf
+https://www.bis.org/events/ccaclosingconfrnp2012/garciaverduetal.pdf	garciaverdu_2012_peso_dollar_intervention.pdf
+https://www.banxico.org.mx/publications-and-press/banco-de-mexico-working-papers/%7B1A22D656-CAD6-B11A-6471-53160723B254%7D.pdf	banxico_usdmxn_intraday_volatility.pdf
+https://www.banxico.org.mx/publications-and-press/banco-de-mexico-working-papers/%7BE83F7823-FDBC-2BD8-09C0-97CC528AF2A1%7D.pdf	banxico_uncertainty_mxn_volatility.pdf
+https://www.bis.org/publ/bppdf/bispap113_h.pdf	bis113_mexico_foreign_lcbond_participation.pdf
+https://www.nber.org/system/files/working_papers/w26012/w26012.pdf	albagli_2019_usmp_international_bondmarkets.pdf
+https://www.imf.org/-/media/Files/Publications/WP/2017/wp1750.ashx	imf_2017_usmp_spillovers_brazil_mexico.pdf
+https://www.imf.org/-/media/files/news/seminars/2021/camdessus/ame/ozge-akinci-paper.pdf	akinci_2021_usmp_spillovers_em.pdf

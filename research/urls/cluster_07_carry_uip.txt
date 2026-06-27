@@ -1,0 +1,79 @@
+# Cluster 07 — Carry / UIP / Currency Crash Risk — direct OA PDF + landing URLs
+# Format: one URL per line. [PDF] = direct OA PDF. [LANDING] = abstract/publisher page. [PAYWALL] = no free PDF.
+
+## 1. Lustig, Roussanov & Verdelhan (2011) — Common Risk Factors in Currency Markets (RFS)
+https://www.nber.org/papers/w14082
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1139447
+https://dspace.mit.edu/handle/1721.1/66103
+https://academic.oup.com/rfs/article-abstract/24/11/3731/1589752
+
+## 2. Brunnermeier, Nagel & Pedersen (2009) — Carry Trades and Currency Crashes (NBER Macro Annual)
+https://www.nber.org/system/files/working_papers/w14473/w14473.pdf
+https://www.journals.uchicago.edu/doi/10.1086/593088
+
+## 3. Menkhoff, Sarno, Schmeling & Schrimpf (2012) — Carry Trades and Global FX Volatility (JF)
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1342968
+https://openaccess.city.ac.uk/id/eprint/3391/
+https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.2012.01728.x
+
+## 4. Lettau, Maggiori & Weber (2014) — Conditional Risk Premia in Currency Markets / DR-CAPM (JFE)
+https://www.nber.org/system/files/working_papers/w18844/revisions/w18844.rev0.pdf
+https://escholarship.org/uc/item/1kz1h4hk
+https://www.sciencedirect.com/science/article/abs/pii/S0304405X14001433
+
+## 5. Daniel, Hodrick & Lu (2017) — The Carry Trade: Risks and Drawdowns (Critical Finance Review)
+https://business.columbia.edu/sites/default/files-efs/pubfiles/6378/Daniel.Hodrick.Lu.Carry%20Trade.Critical%20Finance%20Review.2017.pdf
+https://www.nber.org/system/files/working_papers/w20433/w20433.pdf
+https://www.emerald.com/cfr/article-abstract/6/2/211/1322410
+
+## 6. Lustig & Verdelhan (2007) — Cross Section of FX Risk Premia & Consumption Growth Risk (AER)
+https://www.nber.org/papers/w11104
+https://www.nber.org/system/files/working_papers/w13129/revisions/w13129.rev1.pdf
+https://www.aeaweb.org/articles?id=10.1257/aer.97.1.89
+
+## 7. Koijen, Moskowitz, Pedersen & Vrugt (2018) — Carry (JFE)
+https://www.nber.org/system/files/working_papers/w19325/w19325.pdf
+https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/3/2019/04/Carry.pdf
+https://www.sciencedirect.com/science/article/abs/pii/S0304405X17302666
+
+## 8. Burnside, Eichenbaum, Kleshchelski & Rebelo (2011) — Do Peso Problems Explain Carry Returns? (RFS)
+https://www.nber.org/system/files/working_papers/w14054/revisions/w14054.rev2.pdf
+https://academic.oup.com/rfs/article-abstract/24/3/853/1591669
+
+## 9. Engel (2016) — Exchange Rates, Interest Rates, and the Risk Premium (AER)
+https://www.semanticscholar.org/paper/3605433b6accc5dadb40edff26575f8fc0ca5db5
+https://www.aeaweb.org/articles?id=10.1257/aer.20121365
+
+## 10. Engel (1996) — Forward Discount Anomaly & Risk Premium: A Survey (J. Empirical Finance) [OA uncertain]
+https://www.nber.org/papers/w5312
+https://ideas.repec.org/a/eee/empfin/v3y1996i2p123-192.html
+
+## 11. Fama (1984) — Forward and Spot Exchange Rates (J. Monetary Economics) [PAYWALL — ScienceDirect-only]
+https://ideas.repec.org/a/eee/moneco/v14y1984i3p319-338.html
+https://www.scirp.org/reference/referencespapers?referenceid=3608419
+
+## 12. Verdelhan (2018) — Share of Systematic Variation in Bilateral Exchange Rates (JF)
+https://dspace.mit.edu/handle/1721.1/122354
+https://www.ecb.europa.eu/events/pdf/conferences/130627/2.1a_A.Verdelhan_Paper.pdf
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1930516
+https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.12587
+
+## 13. Lustig, Roussanov & Verdelhan (2014) — Countercyclical Currency Risk Premia / Dollar Carry (JFE)
+http://web.mit.edu/adrienv/www/LRV_JFE_2014.pdf
+https://www.nber.org/papers/w16427
+https://www.sciencedirect.com/science/article/abs/pii/S0304405X1300305X
+
+## 14. Rafferty (2012) — Currency Returns, Skewness and Crash Risk (SSRN WP; rel. JFQA)
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2022920
+https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/skewness-risk-premia-and-the-cross-section-of-currency-returns/1BBBEF83D79377FDBF6545BECAA06C3F
+
+## 15. Miranda-Agrippino & Rey (2020) — U.S. Monetary Policy and the Global Financial Cycle (REStud)
+http://helenerey.eu/Content/_Documents/MirandaAgrippinoRey_REStud_Final.pdf
+https://www.nber.org/papers/w21722
+http://lbsresearch.london.edu/id/eprint/1400/
+https://academic.oup.com/restud/article/87/6/2754/5834728
+
+## 16. Kalemli-Ozcan & Varela (2021) — Five Facts about the UIP Premium (NBER w28923)
+https://www.nber.org/system/files/working_papers/w28923/revisions/w28923.rev1.pdf
+https://sebnemkalemliozcan.com/assets/workingpapers/draft_2024_march_nber.pdf
+https://www.nber.org/papers/w28923

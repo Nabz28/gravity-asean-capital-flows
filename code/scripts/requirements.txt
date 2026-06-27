@@ -1,0 +1,7 @@
+# Gravity data-gathering deps
+# CEIC SDK lives on CEIC's private index — install with:
+#   pip install --extra-index-url https://downloads.ceicdata.com/python ceic_api_client
+ceic_api_client
+pandas
+openpyxl
+python-dotenv

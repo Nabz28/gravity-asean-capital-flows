@@ -1,0 +1,16 @@
+https://www.imf.org/-/media/files/publications/wp/2020/english/wpiea2020171-print-pdf.pdf	koepke_paetzold_2020_capital_flow_data_guide.pdf
+https://www.imf.org/-/media/files/publications/wp/2019/wpiea2019279-print-pdf.pdf	gelos_etal_2019_capital_flows_at_risk.pdf
+https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2020/capital-flows-at-risk-push-pull-and-the-role-of-policy.pdf	eguren_martin_2020_capital_flows_at_risk_push_pull.pdf
+https://research-center.amundi.com/files/nuxeo/dl/c5b4ceef-61fa-444a-9d2a-a88a6dafead7	moussavi_2014_amundi_coincident_indicator_em_flows.pdf
+https://www.federalreserve.gov/econres/ifdp/files/ifdp1268.pdf	converse_levyyeyati_williams_2020_etfs_amplify_gfc.pdf
+https://k-froot.com/wp-content/uploads/2025/09/institutional_portfolio_flows_and_international_investments.pdf	froot_oconnell_seasholes_2001_portfolio_flows_intl_investors.pdf
+https://www.bis.org/publ/work245.pdf	gyntelberg_etal_2008_bis_understanding_asian_equity_flows.pdf
+https://tomas-williams.com/wp-content/uploads/2024/09/bencheffect.pdf	raddatz_schmukler_williams_2017_benchmark_effect.pdf
+https://lorenzopandolfi.net/wp-content/uploads/2025/11/pandolfi_williams_2019.pdf	pandolfi_williams_2019_capital_flows_sovereign_debt_rebalancings.pdf
+https://www.imf.org/external/pubs/ft/wp/2015/wp15127.pdf	cerutti_claessens_puy_2015_push_factors_knowing_your_lender.pdf
+https://arxiv.org/pdf/1802.00793	bacchiocchi_etal_2018_midas_svar_us_capital_flows.pdf
+https://www.iif.com/portals/0/Files/portfolio_flows_tracker_4.0_methodology_note.pdf	iif_2021_em_portfolio_flows_tracker_4_methodology.pdf
+https://www.imf.org/external/pubs/ft/wp/2014/wp1429.pdf	ebeke_lu_2014_em_lc_bond_yields_foreign_holdings.pdf
+https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1468.pdf	ecb_2012_wp1468_timevarying_determinants_em_portfolio_flows.pdf
+https://www.imf.org/en/publications/wp/issues/2026/03/27/capital-flows-to-emerging-markets-disentangling-quantities-from-prices-575061	fernandez_vicondoa_2026_disentangling_quantities_from_prices.pdf
+https://arxiv.org/pdf/2506.00572	imf_2025_machine_learning_growth_at_risk.pdf

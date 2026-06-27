@@ -1,0 +1,69 @@
+# Foreign Flows & Returns Index
+
+Gravity literature sorted into **Foreign Flows & Returns** — 31 papers, ranked by relevance. Part of [[Literature Index]] · [[Gravity Index]].
+
+- **[[Ahmed 2022 Dollarreservesyields]]** ★★★★★ · USA, CHN, SAU
+  - Once you fix simultaneity (price↔flow) and omitted-variable bias (foreign yields + Fed shocks), a **$100B foreign-official UST sale raises the 5/10/30-yr yield by 112/125/126 bps on impact** — roughly
+- **[[Choe 1999 Foreign Destabilize Korea]]** ★★★★★ · KOR
+  - Using trade-level KSE data (414 stocks, Dec-1996–Dec-1997) the canonical result is that foreign investors **are** positive-feedback traders and herd *enormously* (daily LSV herding up to **20.6%** vs 
+- **[[Ebeke Lu 2014]]** ★★★★★ · BRA, CZE, HUN, IDN
+  - A 10pp rise in the foreign-ownership share of an EM's local-currency government bonds lowers yields by **70–90 bps** (causal, IV-identified) but raises yield *volatility* — and the volatility penalty 
+- **[[Froot 2001 Portfolio Flows]]** ★★★★★ · global, TWN, THA, KOR
+  - Weekly cross-border institutional flows forecast emerging-market equity returns beyond their contemporaneous impact (panel adj-R² up to 4.5%); a 1bp flow shock moves both NAV and NY price ~20bp on imp
+- **[[Froot Oconnell Seasholes 2001]]** ★★★★★ · global
+  - Using daily State Street custodial flows into 46 countries (1994–98), foreign inflows are strongly *persistent* and strongly *predict future returns* — in EMs a 1% (of cap) inflow shock precedes a per
+- **[[Froot Oconnell Seasholes 2001 Portfolio Flows Intl Investors]]** ★★★★★ · global, KOR, TWN, THA
+  - Using a closed-end-fund twin-asset trick to separate *information* from *price pressure*, cross-border institutional flows forecast NAV and price returns **by the same magnitude** (emerging markets: b
+- **[[Froot Ramadorai 2005 Currency Returns Institutional Flows]]** ★★★★★ · global, USA, JPN, GBR
+  - Institutional FX flows are bound up with the **transitory** component of currency moves, **not the permanent (intrinsic-value) component**: daily flow-return correlation ≈ 25-28% for majors, the flow/
+- **[[Gyntelberg Etal 2008 Bis Understanding Asian Equity Flows]]** ★★★★★ · IND, IDN, KOR, PHL
+  - Daily foreign net equity purchases *chase* yesterday's local return AND lead next-day FX: a +1pp scaled net-purchase shock → +0.59% next-day currency appreciation in Korea/Taiwan — the cleanest empiri
+- **[[Iwatsubo 2021 Foreign Investors Tokyo Mirror]]** ★★★★★ · JPN, USA
+  - Over 39 years (1980-2018) of weekly TSE data, foreign investors' trades carry a positive long-run price impact and rising efficient-price information share (33%→44%), but once you control for S&P 500 
+- **[[Jotikasthira 2012 Asset Fire Sales Funding Shocks]]** ★★★★★ · global, THA, IDN, KOR
+  - Sorting 25 EMs each week by "Capital At-Risk" (fund flows × prior country allocation), the top-minus-bottom quintile earns **+176 bps in week 0** (top +118bps / bottom -58bps) and then **reverts almos
+- **[[Liao2024 Smart Money Northbound]]** ★★★★★ · CHN, HKG
+  - Abnormal northbound foreign holdings predict the *cross-section* of Chinese stock returns — a long-high/short-low decile spread earns **1.94%/month (t=2.97), ~23.3% p.a., Sharpe 1.57**, with CAPM/CH-3
+- **[[Mamburu 2025 Portfolioflows Assetprices]]** ★★★★★ · ZAF, global
+  - SA non-resident bond flows co-move with GLOBAL prices (EMBI, UST, GBI-EM) far more than domestic prices, while equity flows track domestic equities RELATIVE to DM — and the JSE non-resident transactio
+- **[[Richards 2005 Big Fish]]** ★★★★★ · IDN, KOR, PHL, THA
+  - Daily total-foreign-flow data for 6 Asian markets show foreigners are fast positive-feedback traders chasing *US* returns (push ≥ pull), and net inflows of 1% of market cap move local prices ~38% — mo
+- **[[Warnock 2006 Uscapitalflows]]** ★★★★★ · USA, JPN, CHN, HKG
+  - Foreign official bond inflows are detectable in the price of the world's safest asset — absent the last 12 months of foreign flows the 10-yr Treasury yield would be ~90 bps higher; a reversal to net s
+- **[[Barber 2009 Individual Losses]]** ★★★★ · TWN
+  - In Taiwan, individuals' aggregate portfolio loses 3.8pp/yr (≈2.2% of GDP) to institutions; foreigners are the single most profitable and most aggressive group (68.4% aggressive), capturing ~46% of all
+- **[[Bartkiewicz 2021 Polish Govbond Market]]** ★★★★ · POL
+  - Foreign holdings of PLN government debt nearly **quadrupled from PLN 59bn (Mar-2009) to PLN 207bn (Apr-2013)**, lifting the non-resident share from **13% to 37%** during QE — then stalled/reversed (ne
+- **[[Beltran 2012 Foreignholdingsyields]]** ★★★★ · USA, JPN, CHN
+  - A $100B foreign-official UST inflow lowers the 5-yr term premium by **~46–50 bps in the short run** (2SLS), but only **~17–20 bps in the long run** once foreign *private* investors are allowed to reac
+- **[[Bertaut 2024 Foreigntreasuryholdings]]** ★★★★ · USA, CHN
+  - The foreign-holdings → long-rate elasticity is **regime-dependent — ~4.4 bps per 1pp of holdings pre-ZLB vs ~6.1 bps at the ZLB** — but the apparent "structural break" is *not* structural: it is the Z
+- **[[Christensen 2019 Bondflows Foreigners]]** ★★★★ · MEX
+  - A 1pp rise in the foreign-held share of Mexican peso bonos raises their bond liquidity premium by **~0.75 bp** (adj. R²≈0.73); the +40pp foreign-share surge of 2010–2017 added **~0.3% (30 bp)** of liq
+- **[[Cnb 2020 Float To Floor And Back]]** ★★★★ · CZE, EUR
+  - A pre-announced FX floor triggered EUR 75.9bn of CNB interventions and a flood of foreign capital that lifted non-resident ownership of Czech govt bonds from ~14% to >50% (58% incl. FX bonds), pushed 
+- **[[Elsiefy 2017 Foreign Investors Qatar]]** ★★★★ · QAT
+  - Foreign institutional flows *lead* the Qatari market in BOTH bull and bear states (regime-conditional coefficients +0.0054 bull / +0.00028 bear, both significant) but CANNOT flip the regime — i.e. flo
+- **[[Fii Stockmarket Volatility Ijcm]]** ★★★★ · IND
+  - On 1,005 daily obs (Jan-2008→Feb-2012), lagged BSE return drives both the *level* and *volatility* of FII flow (return→flow mean-spillover coef .0082, t=13.1; return→flow-vol coef .000011, t=3.4) whil
+- **[[Fpi Flows Expectations Brazilian Stock Market]]** ★★★★ · BRA, USA
+  - Foreign equity inflows and Ibovespa returns are strongly *contemporaneously* correlated (+0.40) but flows have only a **temporary** price impact (IRF fades within months) and fail Granger tests — whil
+- **[[Icrier Wp109 Fpi Equity Dynamics]]** ★★★★ · IND
+  - Daily 2000-2002 FII trade-imbalance loads +3.49 (t=6.82) on *lagged* daily Sensex return but ~0 on monthly returns, LSV herding = 9.41% daily / 14.72% monthly (rising to heavy sell-side herding in the
+- **[[Idb Foreigninvestors Localcurrency Latam]]** ★★★★ · ARG, BRA, CHL, COL
+  - Foreign participation in LatAm local-currency government bonds is a double-edged sword — it compresses yield spreads by ~4.5–12bp (up to 22–29bp with time effects) per extra ppt of foreign share in ca
+- **[[Kim Managing Capital Flows Korea]]** ★★★★ · KOR, USA
+  - A portfolio-inflow shock of ~2.5% of trend GDP raises KOSPI ~3% on impact (and KOSDAQ ~4%) and the effect persists ~1 year, but FX-rate response is tiny (~0.25%, often insignificant) because the centr
+- **[[Kucera 2017 Longterm Yield Decomposition]]** ★★★★ · CZE, USA, EUR
+  - Decomposing the Czech govt bond yield into risk-neutral yield + term premium + credit-risk premium + a "portfolio effect" residual shows the **portfolio effect (foreign-flow demand) drove 1Y yields ne
+- **[[Bis113 Mexico Foreign Lcbond Participation]]** ★★★ · CHN, IND, IDN, MYS
+  - Once foreign holdings exceed ~13% of a local-currency EME govt bond market, foreign participation *narrows* yield spreads in calm times (~43bp tighter at 40% holdings under appreciation expectations) 
+- **[[Tabak 2002 Foreign Capital Random Walk]]** ★★★ · BRA
+  - Daily Ibovespa rejected the random walk *before* 1994 (Z1 7.9, Z2 5.3 at q=2) but *not* after (post-1994 stats insignificant) — and foreign portfolio inflows, which jumped ~6× post-1994 (mean inflow U
+- **[[Tabak Stock Prices Exchange Rates Brazil]]** ★★★ · BRA, USA
+  - In Brazilian daily data (1994–2002, N=1,922), equity prices *linearly* Granger-cause the BRL exchange rate (Wald 48.6, p<0.01) with a **negative** sign (portfolio/flow channel), while the exchange rat
+- **[[2025 Fpi Equity Debt Flows India]]** ★★ · IND
+  - Monthly NSDL FPI net flows show India equity swinging from +₹3.71 lakh-crore (2023) to −₹2.10 lakh-crore (2022) and debt from −₹104,873 cr (2020 COVID) to +₹110,813 cr (2024 post-JPM-index-inclusion) 
+
+---
+Related: [[Literature Index]] · [[Alpha Engine]] · [[Gravity Index]]

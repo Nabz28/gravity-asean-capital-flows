@@ -1,0 +1,10 @@
+https://faculty.georgetown.edu/evansm1/New%20Micro/Scalia%20intervention.pdf	scalia_2008_fx_intervention_order_flow.pdf
+https://www.bis.org/publ/bppdf/bispap113_g.pdf	cnb_2020_float_to_floor_and_back.pdf
+https://journal.fsv.cuni.cz/storage/1427_02_36_kucera_final_issue_1_2019_.pdf	kucera_2019_czech_yield_curve_decomposition_lowerbound.pdf
+https://www.cnb.cz/export/sites/cnb/en/economic-research/.galleries/research_publications/cnb_wp/cnbwp_2017_12.pdf	kucera_2017_longterm_yield_decomposition.pdf
+https://www.cnb.cz/export/sites/cnb/en/economic-research/.galleries/research_publications/cnb_wp/cnbwp_2005_05.pdf	babecky_2005_czech_beer_equilibrium.pdf
+https://www.cnb.cz/export/sites/cnb/en/economic-research/.galleries/research_publications/cnb_wp/cnbwp_2003_07.pdf	gersl_holub_2003_fx_intervention_inflation_targeting.pdf
+https://www.cnb.cz/export/sites/cnb/en/economic-research/.galleries/research_publications/cnb_rpn/rpn_3_2014.pdf	lizal_schwarz_2014_exchange_rate_zlb_instrument.pdf
+https://journal.fsv.cuni.cz/storage/1066_s_398_415.pdf	2006_testing_cnb_fx_intervention_effectiveness.pdf
+https://www.bis.org/publ/bppdf/bispap89j.pdf	cnb_2016_impact_exchange_rate_commitment.pdf
+https://arxiv.org/pdf/1308.6120	2013_czech_german_stock_diversification_cointegration.pdf

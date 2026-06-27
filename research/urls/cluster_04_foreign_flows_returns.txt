@@ -1,0 +1,83 @@
+# Cluster 04 — Foreign Investor Flows and Returns in EM/Asia
+# Format: [tag] short-title | URL
+# tags: OA = free full text (verified/near-verified), LANDING = publisher/abstract page,
+#       PAYWALL = gated (ScienceDirect/Wiley/OUP), WP = working-paper repository
+
+# 1. Richards (2005) Big Fish in Small Ponds (JFQA)
+OA       Richards-2005-RBA-RDP2004-05-PDF | https://www.rba.gov.au/publications/rdp/2004/pdf/rdp2004-05.pdf
+LANDING  Richards-2005-JFQA-Cambridge | https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/abs/big-fish-in-small-ponds-the-trading-behavior-and-price-impact-of-foreign-investors-in-asian-emerging-equity-markets/E0BD453E7759C9FB2FA2999BAE20DE7B
+LANDING  Richards-2005-RBA-RDP-record | https://www.rba.gov.au/publications/rdp/2004/2004-05/
+
+# 2. Froot, O'Connell & Seasholes (2001) Portfolio Flows of International Investors (JFE)
+WP       Froot-OConnell-Seasholes-2001-NBER-w6687 | https://www.nber.org/papers/w6687
+LANDING  Froot-OConnell-Seasholes-2001-RePEc | https://ideas.repec.org/a/eee/jfinec/v59y2001i2p151-193.html
+PAYWALL  Froot-OConnell-Seasholes-2001-DOI | https://doi.org/10.1016/S0304-405X(00)00084-2
+
+# 3. Griffin, Nardari & Stulz (2004) Daily Cross-Border Equity Flows: Pushed or Pulled? (REStat)
+WP       Griffin-Nardari-Stulz-2004-NBER-w9000 | https://www.nber.org/papers/w9000
+LANDING  Griffin-Nardari-Stulz-2004-MIT-REStat | https://direct.mit.edu/rest/article-abstract/86/3/641/57484
+LANDING  Griffin-Nardari-Stulz-SSRN | https://papers.ssrn.com/sol3/papers.cfm?abstract_id=424503
+
+# 4. Choe, Kho & Stulz (1999) Do Foreign Investors Destabilize Stock Markets? Korea 1997 (JFE)
+OA       Choe-Kho-Stulz-1999-OSU-PDF | https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/0/30211/files/2016/05/foreign-investors-destabilize-13uo0br.pdf
+WP       Choe-Kho-Stulz-1999-NBER-w6661 | https://www.nber.org/papers/w6661
+PAYWALL  Choe-Kho-Stulz-1999-ScienceDirect | https://www.sciencedirect.com/science/article/abs/pii/S0304405X99000379
+
+# 5. Jotikasthira, Lundblad & Ramadorai (2012) Asset Fire Sales and Purchases (JF)
+OA       Jotikasthira-Lundblad-Ramadorai-2012-UNC-PDF | https://cdr.lib.unc.edu/downloads/xd07h290w?locale=en
+LANDING  Jotikasthira-Lundblad-Ramadorai-2012-UNC-record | https://cdr.lib.unc.edu/concern/articles/s7526p14k
+PAYWALL  Jotikasthira-Lundblad-Ramadorai-2012-Wiley | https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.2012.01780.x
+
+# 6. Brennan & Cao (1997) International Portfolio Investment Flows (JF)
+PAYWALL  Brennan-Cao-1997-Wiley | https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.1997.tb02744.x
+LANDING  Brennan-Cao-1997-SSRN | https://papers.ssrn.com/sol3/papers.cfm?abstract_id=8339
+WP       Brennan-Cao-UCBerkeley-RPF271 | https://econpapers.repec.org/RePEc:ucb:calbrf:rpf-271
+
+# 7. Bekaert & Harvey (2000) Foreign Speculators and Emerging Equity Markets (JF)
+WP       Bekaert-Harvey-2000-NBER-w6312 | https://www.nber.org/papers/w6312
+OA       Bekaert-Harvey-EmergingMarketsFinance-Duke-PDF | https://people.duke.edu/~charvey/Research/Published_Papers/P83_Emerging_markets_finance.pdf
+PAYWALL  Bekaert-Harvey-2000-Wiley | https://onlinelibrary.wiley.com/doi/abs/10.1111/0022-1082.00220
+
+# 8. Froot & Ramadorai (2008) Institutional Portfolio Flows and International Investments (RFS)
+OA       Froot-Ramadorai-2008-author-PDF | https://www.tarunramadorai.com/TarunPapers/instflows_january2007_total.pdf
+WP       Froot-Ramadorai-NBER-w8472 | https://www.nber.org/papers/w8472
+LANDING  Froot-Ramadorai-2008-OUP-RFS | https://academic.oup.com/rfs/article-abstract/21/2/937/1609654
+
+# 9. Bekaert, Harvey & Lumsdaine (2002) Dynamics of Emerging Market Equity Flows (JIMF) / NBER w6669
+OA       Bekaert-Harvey-Lumsdaine-NBER-w6669-PDF | https://www.nber.org/system/files/working_papers/w6669/w6669.pdf
+LANDING  Bekaert-Harvey-Lumsdaine-NBER-record | https://www.nber.org/papers/w6669
+PAYWALL  Bekaert-Harvey-Lumsdaine-2002-ScienceDirect | https://www.sciencedirect.com/science/article/abs/pii/S0261560602000482
+
+# 10. Ulku & Weber (2014) Foreign Investor Flows and Emerging Stock Market Returns (Review of Finance)
+LANDING  Ulku-Weber-2014-OUP-RoF | https://academic.oup.com/rof/article/18/4/1541/1606457
+PAYWALL  Ulku-Weber-2014-DOI | https://doi.org/10.1093/rof/rft030
+
+# 11. Boyer & Zheng (2009) Investor Flows and Stock Market Returns (J Empirical Finance)
+LANDING  Boyer-Zheng-2009-SSRN | https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1838594
+PAYWALL  Boyer-Zheng-2009-ScienceDirect | https://www.sciencedirect.com/science/article/abs/pii/S0927539808000455
+
+# 12. Rudiawarni, Sulistiawan & Sergi (2024) Net Foreign Purchases & Returns, Indonesia (Economic Modelling)
+WP       Rudiawarni-2024-HarvardCID-landing | https://www.hks.harvard.edu/centers/cid/publications/role-net-purchase-stocks-foreign-investors-boosting-stock-returns-evidence
+PAYWALL  Rudiawarni-2024-ScienceDirect | https://www.sciencedirect.com/science/article/abs/pii/S0264999324000865
+PAYWALL  Rudiawarni-2024-DOI | https://doi.org/10.1016/j.econmod.2024.106730
+
+# 13. Wang (2007) Foreign Equity Trading & EM Volatility: Indonesia & Thailand (J Dev Economics)
+PAYWALL  Wang-2007-ScienceDirect | https://www.sciencedirect.com/science/article/abs/pii/S0304387806000605
+LANDING  Wang-2007-RePEc | https://ideas.repec.org/a/eee/deveco/v84y2007i2p798-811.html
+
+# 14. Vo (2017) Trading of Foreign Investors and Stock Returns, Vietnam (Int Rev Financial Analysis)
+PAYWALL  Vo-2017-ScienceDirect | https://www.sciencedirect.com/science/article/abs/pii/S1057521917300704
+LANDING  Vo-2017-RePEc | https://ideas.repec.org/a/eee/finana/v52y2017icp88-93.html
+
+# 15. Kim & Wei (2002) Foreign Portfolio Investors Before and During a Crisis (J Int Economics)
+OA       Kim-Wei-2002-NBER-author-PDF | https://users.nber.org/~wei/data/kim&wei2002a/kim&wei2002a.pdf
+PAYWALL  Kim-Wei-2002-ScienceDirect | https://www.sciencedirect.com/science/article/abs/pii/S002219960100109X
+
+# 16. Bae, Chan & Ng (2004) Investibility and Return Volatility (JFE)
+LANDING  Bae-Chan-Ng-2004-SemanticScholar | https://www.semanticscholar.org/paper/75c0e7f090649b432b03dff6b7bf6250b3f9ccc9
+LANDING  Bae-Chan-Ng-2004-SSRN | https://papers.ssrn.com/sol3/papers.cfm?abstract_id=326481
+PAYWALL  Bae-Chan-Ng-2004-ScienceDirect | https://www.sciencedirect.com/science/article/abs/pii/S0304405X03001661
+
+# 17. Dahlquist & Robertsson (2001) Direct Foreign Ownership & Firm Characteristics (JFE)
+PAYWALL  Dahlquist-Robertsson-2001-ScienceDirect | https://www.sciencedirect.com/science/article/abs/pii/S0304405X00000928
+LANDING  Dahlquist-Robertsson-2001-RePEc | https://ideas.repec.org/a/eee/jfinec/v59y2001i3p413-440.html

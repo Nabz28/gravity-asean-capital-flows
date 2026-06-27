@@ -1,0 +1,9 @@
+variable,coef_lambda_min,coef_lambda_1se,selected_1se
+imports,-0.0691,0,-
+realrate,0.0481,0,-
+ca,0.0319,0,-
+reserves,0.0318,0,-
+carry,-0.0299,0,-
+gdp,-0.0154,0,-
+reer,-0.0068,0,-
+cpi,0,0,-

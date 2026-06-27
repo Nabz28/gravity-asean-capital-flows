@@ -1,0 +1,3 @@
+https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/justhowmuchdoindividualinvestorslose_rfs_2009.pdf	barber_2009_individual_losses.pdf
+http://www.econ.yale.edu/~shiller/behfin/2004-04-10/barber-lee-liu-odean.pdf	barber_2004_day_traders.pdf
+https://www.tarunramadorai.com/TarunPapers/instflows_january2007_total.pdf	froot_2001_portfolio_flows.pdf

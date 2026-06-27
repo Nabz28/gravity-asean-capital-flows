@@ -1,0 +1,8 @@
+term,beta,se,p,method
+capflow_l1_z,0.0539,0.0427,0.2077,Within FE + lagged DV (Nickell-aware)
+carry_z,0.245,0.171,0.1522,Within FE + lagged DV (Nickell-aware)
+realrate_z,-0.057,0.0664,0.3911,Within FE + lagged DV (Nickell-aware)
+gdp_z,-0.0099,0.0319,0.7567,Within FE + lagged DV (Nickell-aware)
+ca_z,0.0315,0.014,0.0248,Within FE + lagged DV (Nickell-aware)
+reserves_z,0.0387,0.0173,0.025,Within FE + lagged DV (Nickell-aware)
+reer_z,-0.024,0.0177,0.1752,Within FE + lagged DV (Nickell-aware)

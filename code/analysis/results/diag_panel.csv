@@ -1,0 +1,7 @@
+test,statistic,df,p_value,note
+Pesaran CD (cross-sectional dependence),26.718,-,0,H0: cross-sectional independence; reject => use Driscoll-Kraay
+Breusch-Godfrey/Wooldridge (serial corr.),297.148,168,0,H0: no serial correlation; reject => DK lag>0
+F-test: country fixed effects,1.172,"6,1537",0.3187,H0: pooling adequate; reject => keep country FE
+LM test: time effects,478.112,1,0,H0: no time effects; reject => keep month FE
+Panel unit root (Maddala-Wu): inflow proxy,4091.229,-,0,H0: all series have a unit root; reject => stationary
+Panel unit root (Maddala-Wu): current account,432.665,-,0,H0: all series have a unit root; reject => stationary

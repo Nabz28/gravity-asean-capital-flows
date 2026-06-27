@@ -1,0 +1,5 @@
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9510561/	gcc_2022_volatility_connectedness.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9458538/	gcc_2022_pandemic_contagion.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9760372/	gcc_2022_oil_risk_spillover_covid.pdf
+https://www.cud.ac.ae/sites/default/files/pdf/Stock%20price%20determinants%20on%20Abu%20Dhabi%20Securities%20Exchange%20A%20Python-based%20OLS%20approach.pdf	cud_adx_stock_price_determinants_ols.pdf
+https://asjp.cerist.dz/en/downArticle/417/20/1/290440	asjp_uae_financial_development_efficiency.pdf

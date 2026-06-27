@@ -1,0 +1,10 @@
+.env
+*.env
+__pycache__/
+.ruff_cache/
+node_modules/
+*.xlsx
+*.docx
+# licensed raw data and copyrighted source PDFs are never committed:
+/data/
+research/papers/

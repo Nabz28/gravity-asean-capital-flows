@@ -1,0 +1,8 @@
+https://www.bis.org/publ/work430.pdf	lahuravega_2013_forex_intervention_intraday.pdf
+https://www.imf.org/external/pubs/ft/wp/2014/wp14217.pdf	tashu_2014_motives_effectiveness_forex.pdf
+https://www.bcrp.gob.pe/docs/Publicaciones/Documentos-de-Trabajo/2008/Working-Paper-02-2008.pdf	rossini_2008_capital_inflows_peru.pdf
+https://www.bcrp.gob.pe/docs/Publicaciones/Documentos-de-Trabajo/2011/Documento-de-Trabajo-08-2011.pdf	rossini_2011_capitalflows_forex.pdf
+https://publications.iadb.org/publications/english/document/The-effects-of-foreign-investors-holdings-on-the-local-currency-sovereign-bond-markets-in-Latin-America.pdf	idb_foreigninvestors_localcurrency_latam.pdf
+https://s3.us-east-1.amazonaws.com/site.documents.cdn.prod.bvl.com.pe/BVL-_Efecto_Reclasificacion_VF_a_publicarse_ingles.pdf	bvl_2015_msci_reclassification_impact.pdf
+https://www.imf.org/external/pubs/ft/wp/2010/wp10169.pdf	garciaescribano_2010_drivers_dedollarization.pdf
+https://www.bcrp.gob.pe/docs/Publicaciones/Documentos-de-Trabajo/2009/Working-Paper-08-2009.pdf	castillo_2009_passthrough_dollarization.pdf

@@ -1,0 +1,103 @@
+# Cluster 12 — Backtesting Rigor, Transaction Costs, FX vs Random Walk, Multiple Testing
+# Format: [STATUS] Citation
+#   OA   = open-access full-text PDF available (link is direct PDF or free landing)
+#   WP   = open working-paper / preprint substitute for a paywalled journal version
+#   PAY  = paywalled (ScienceDirect / Wiley / Oxford / Springer / T&F); WP substitute noted if any
+# ------------------------------------------------------------------------------
+
+# --- A. FX predictability vs random walk ---
+
+[PAY] Meese & Rogoff (1983) Empirical Exchange Rate Models of the Seventies: Do They Fit Out of Sample? JIE 14:3-24
+https://www.sciencedirect.com/science/article/abs/pii/002219968390017X     # ScienceDirect-only, CRITICAL
+https://ideas.repec.org/a/eee/inecon/v14y1983i1-2p3-24.html               # RePEc landing
+https://rogoff.scholars.harvard.edu/publications/empirical-exchange-rate-models-seventies-do-they-fit-out-sample  # author index (no PDF)
+
+[OA] Engel & West (2005) Exchange Rates and Fundamentals. JPE 113(3):485-517
+https://users.ssc.wisc.edu/~cengel/PublishedPapers/EngelWestJPE.pdf       # author PDF (verified)
+https://www.nber.org/papers/w10723                                        # NBER w10723
+
+[OA] Clark & West (2007) Approximately Normal Tests for Equal Predictive Accuracy in Nested Models. J.Econometrics 138(1):291-311
+https://www.ecb.europa.eu/events/pdf/conferences/ftworkshop05/Clark_West.pdf  # ECB PDF
+https://www.nber.org/papers/t0326                                         # NBER tech wp t0326
+https://www.sciencedirect.com/science/article/abs/pii/S0304407606000960   # journal (PAY)
+
+# --- B. Out-of-sample evaluation methodology ---
+
+[WP] Inoue & Kilian (2004) In-Sample or Out-of-Sample Tests of Predictability: Which One Should We Use? Econometric Reviews 23(4):371-402
+https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp195.pdf                     # ECB WP 195 (free)
+https://www.tandfonline.com/doi/abs/10.1081/ETC-200040785                 # journal (PAY)
+
+[OA] Campbell & Thompson (2008) Predicting Excess Stock Returns Out of Sample: Can Anything Beat the Historical Average? RFS 21(4):1509-1531
+https://dash.harvard.edu/bitstreams/7312037c-4c39-6bd4-e053-0100007fdf3b/download  # Harvard DASH PDF
+https://academic.oup.com/rfs/article-abstract/21/4/1509/1567518           # journal (PAY)
+
+[OA] Goyal & Welch (2008) A Comprehensive Look at the Empirical Performance of Equity Premium Prediction. RFS 21(4):1455-1508
+https://www.nber.org/papers/w10483                                        # NBER w10483
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1211941               # SSRN
+
+# --- C. Multiple testing / deflated Sharpe / backtest overfitting ---
+
+[OA] Harvey, Liu & Zhu (2016) ...and the Cross-Section of Expected Returns. RFS 29(1):5-68
+https://www.nber.org/papers/w20592                                        # NBER w20592
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2249314               # SSRN
+
+[OA] Bailey, Borwein, Lopez de Prado & Zhu (2014) Pseudo-Mathematics and Financial Charlatanism. Notices AMS 61(5):458-471
+https://www.ams.org/notices/201405/rnoti-p458.pdf                         # AMS PDF (public; 403 to bots)
+https://scholarworks.wmich.edu/math_pubs/40/                              # WMU mirror
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2308659               # SSRN
+
+[OA] Bailey & Lopez de Prado (2014) The Deflated Sharpe Ratio. JPM 40(5):94-107
+https://www.davidhbailey.com/dhbpapers/deflated-sharpe.pdf                # author PDF (verified)
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2460551               # SSRN
+
+[PAY] Lopez de Prado (2018) Advances in Financial Machine Learning (book) — Ch.11-12 backtesting/CPCV, PBO
+https://www.wiley.com/en-us/Advances+in+Financial+Machine+Learning-p-9781119482086  # book (PAY)
+https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf                  # WP: Probability of Backtest Overfitting (free)
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3031282               # WP: 7 Reasons Most ML Funds Fail (free)
+
+[PAY] White (2000) A Reality Check for Data-Snooping. Econometrica 68(5):1097-1126
+https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-0262.00152           # journal (PAY)
+https://homepage.ntu.edu.tw/~ckuan/pdf/snoop01.pdf                        # WP: STW application w/ Reality Check method (free)
+
+[WP] Hansen (2005) A Test for Superior Predictive Ability (SPA). JBES 23(4):365-380
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=264569                # SSRN / Brown WP (free)
+https://www.tandfonline.com/doi/abs/10.1198/073500105000000063           # journal (PAY)
+
+[OA] Sullivan, Timmermann & White (1999) Data-Snooping, Technical Trading Rule Performance, and the Bootstrap. JF 54(5):1647-1691
+https://homepage.ntu.edu.tw/~ckuan/pdf/snoop01.pdf                        # NTU teaching PDF
+https://ideas.repec.org/p/fmg/fmgdps/dp303.html                          # LSE FMG DP303 (free)
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=160330                # SSRN
+
+[OA] Harvey & Liu (2015) Backtesting / (2014) Evaluating Trading Strategies — Sharpe haircuts
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2345489               # SSRN "Backtesting"
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2474755               # SSRN "Evaluating Trading Strategies"
+https://people.duke.edu/~charvey/research.htm                             # Harvey research index
+
+[OA] Harvey & Liu (2021) Lucky Factors. JFE 141(2):413-435
+https://jacobslevycenter.wharton.upenn.edu/wp-content/uploads/2015/05/Lucky-Factors.pdf  # WP PDF
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2528780               # SSRN
+https://www.sciencedirect.com/science/article/abs/pii/S0304405X21001410   # journal (PAY)
+
+# --- D. Transaction costs / real trading ---
+
+[OA] Novy-Marx & Velikov (2016) A Taxonomy of Anomalies and Their Trading Costs. RFS 29(1):104-147
+https://www.nber.org/papers/w20721                                        # NBER w20721
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2535173               # SSRN
+
+[OA] Bajgrowicz & Scaillet (2012) Technical Trading Revisited: False Discoveries, Persistence Tests, and Transaction Costs. JFE 106(3):473-491
+https://access.archive-ouverte.unige.ch/access/metadata/c0c2aa38-f0bf-430e-b994-dbe8bb53fb13/download  # Geneva OA (verified)
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1095202               # SSRN
+https://www.sciencedirect.com/science/article/abs/pii/S0304405X1200116X   # journal (PAY)
+
+[OA] Frazzini, Israel & Moskowitz (2018) Trading Costs / (2012) Trading Costs of Asset Pricing Anomalies  [NOTE: developed markets only]
+https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/3/2021/08/Trading-Cost.pdf  # AQR PDF (2018)
+https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/3/2021/08/Trading-Cost-of-Asset-Pricing-Anomalies.pdf  # AQR PDF (2012)
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3229719               # SSRN (2018)
+
+# --- E. EM-specific anchors (supplementary, region-correct) ---
+
+[OA] An Anatomy of Currency Strategies: The Role of Emerging Markets. NBER WP w32900
+https://www.nber.org/system/files/working_papers/w32900/revisions/w32900.rev0.pdf  # NBER PDF (verified)
+
+[PAY] Cost mitigation of factor investing in emerging equity markets. J. Asset Management (2024)
+https://link.springer.com/article/10.1057/s41260-024-00353-4              # Springer (PAY; seek preprint/institutional)

@@ -1,0 +1,69 @@
+# Country Microstructure Index
+
+Gravity literature sorted into **Country Microstructure** — 31 papers, ranked by relevance. Part of [[Literature Index]] · [[Gravity Index]].
+
+- **[[Rhee 2009 Foreign Institutional Liquidity]]** ★★★★★ · IDN
+  - On the Jakarta Stock Exchange (2002-2007), a +10% rise in foreign institutional ownership *Granger-causes* worse liquidity next month — spread +~2%, depth -~3%, price-sensitivity +~4% — overturning th
+- **[[Banxico Usdmxn Intraday Volatility]]** ★★★★ · MEX, USA, CHN
+  - On 5-minute USD/MXN data (2008–2017), the FOMC rate decision drives the biggest intraday vol jump (+337% instantaneous, +31% of daily cumulative absolute return), US Non-Farm Payrolls +311%, Chinese G
+- **[[Bnm2024 Bis171m Capital Flows Fx Stability]]** ★★★★ · MYS
+  - Domestic pension/insurance NBFIs act as an automatic stabiliser to non-resident bond flows in Malaysia — government-bond holdings of domestic NBFIs vs foreigners ran a correlation of **−0.34 over 2009
+- **[[Choe 2005 Domestic Edge Foreign Korea]]** ★★★★ · KOR
+  - Trade-level KSE data (1996–98) show foreign investors are **systematically disadvantaged vs domestic individuals** — they pay **~0.144% more on buys and receive ~0.162% less on sells (round-trip ~0.30
+- **[[Cowan 2007 Sudden Stops Chile 1998]]** ★★★★ · CHL
+  - Chile's 1998 "sudden stop" (net flows fell from +7% GDP / US$5.8bn to <1% / US$0.7bn) was really a *sudden start of resident outflows* — gross inflows stayed positive (US$4.1bn 12m to 1998Q4); the adj
+- **[[Fatum 2005 Fx Intervention Monetary]]** ★★★★ · JPN, USA
+  - Japan sold ¥35tn (~USD 316bn) of yen for dollars across Jan-2003 to Mar-2004 — the largest FX intervention in history — yet the yen still appreciated 14% (119→104), and effectiveness collapsed as freq
+- **[[Jara 2022 Fx Intervention Effectiveness]]** ★★★★ · CHL
+  - CLP/USD daily volatility is well described by a 2-state Markov-Switching EGARCH(1,1) with a very persistent low-vol state (π₁₁=0.993) and a less-persistent high-vol state (π₂₂=0.852); FX interventions
+- **[[Mas 2001 Singapore Exchange Rate Policy]]** ★★★★ · SGP
+  - Singapore runs monetary policy *through* the trade-weighted SGD (NEER) inside an undisclosed band with "lean against the wind" intervention — so for SGP, FX flow consequences are state-dependent on ba
+- **[[Sarb 2021 Nonresident Bond Stats Box]]** ★★★★ · ZAF
+  - JSE switched non-resident bond stats from MATCHED-trade to SETTLED-trade in Nov 2020, and the two are not comparable — 2019 showed net SALES of R39.1bn (matched) vs net PURCHASES of R76.8bn (settled),
+- **[[Almujamed 2018 Predictable Returns Qatar]]** ★★★ · QAT
+  - The Qatar Stock Exchange is NOT weak-form efficient — variable moving-average rules beat buy-and-hold in 60.03% of cases (317/528) NET of 0.40% transaction costs, with the (1,50) rule earning +7.12% m
+- **[[Banrep Capital Controls Fx Intervention Colombia]]** ★★★ · COL
+  - Colombia's URR (unremunerated reserve requirement, set at 47% of debt ≤18m in Sep-1993) lengthened external-debt maturity but did NOT cut inflow volume or crisis vulnerability; option-based FX interve
+- **[[Barber 2004 Day Traders]]** ★★★ · TWN
+  - Heavy day traders earn gross profits (top group's buys beat sells by 31bp/day) but lose net of costs; >80% of day traders lose money — yet a persistent ~1% subgroup keeps a 62bp/day edge that survives
+- **[[Bis 2008 Hongkong Capitalflows]]** ★★★ · HKG, CHN, USA
+  - Under the HKD-USD currency board (LERS), HK runs huge gross two-way flows (inflows from −90% to +70% of GDP, outflows −80% to +90% of GDP 1998→2007) but tiny net balances; the binding adjustment varia
+- **[[Bis 2012 Singapore Govbond Market Development]]** ★★★ · SGP
+  - SGS is the textbook *issued-without-fiscal-need, pure safe-haven sink*: market cap tripled **S$43.3bn (2000) → S$138.5bn (2011)**, the curve was extended to 30Y in 2012, and end-2011 risk-aversion fli
+- **[[Bis 2013 Exchange Rate Centred Singapore]]** ★★★ · SGP
+  - Singapore *targets the S$NEER, not the interest rate* (basket-band-crawl), so domestic rates are endogenous to global flows — gross capital inflows swung from **−9.2% of GDP (2008–09) to 55% of GDP/qu
+- **[[Bis148 2024 Polish Financial System Changes]]** ★★★ · POL
+  - Non-resident holdings of Polish Treasury bonds **fell ~23% to PLN 146.2bn (2018-22)** while domestic banks' T-bond portfolios rose **~36% to PLN 353.8bn** — a bank-absorbs-as-foreigners-exit dynamic —
+- **[[Bis2015 Cnh Cny Pricing Differential]]** ★★★ · CHN, HKG
+  - The offshore-onshore renminbi gap is a *liquidity-and-segmentation* spread, not a fundamentals spread — relative CNH/CNY **bid-ask spread loads +0.074–0.078*** on the gap level, global risk (lnVIX) lo
+- **[[Cnb 2016 Impact Exchange Rate Commitment]]** ★★★ · CZE, EUR, DEU
+  - A pre-announced ~5% CZK devaluation floor (CZK 27/EUR, Nov 2013) produced only a ~0.5pp CPI and ~0.8pp PPI price-level wedge after 2 years — roughly half the CNB's ex-ante 1.6pp expectation, because i
+- **[[G24 Malaysia Sept1998 Controls]]** ★★★ · MYS, THA, KOR, IDN
+  - The KLCI fell ~80% — from ~1,300 (Feb-1997) to a low of **262 (early Sep-1998)** — driven by volatile *portfolio* (not bank-loan) flows: a net **>RM30bn** of portfolio capital fled in the last three q
+- **[[Garciaverdu 2012 Peso Dollar Intervention]]** ★★★ · MEX
+  - Using a Dominguez-style intraday event study on the 5-min peso/USD bid-ask spread, the *rules-based, minimum-price* liquidity auction (Type 3, Oct-2008) shows **no robust effect** once VIX is controll
+- **[[Lahuravega 2013 Forex Intervention Intraday]]** ★★★ · PER
+  - Using minute-by-minute undisclosed BCRP intervention data (2009–2011), central-bank FX operations have a *significant, transitory, asymmetric* intraday effect on PEN/USD — sales move the rate within ~
+- **[[Mas Bis Singapore Non Internationalisation]]** ★★★ · SGP
+  - Singapore deliberately keeps the SGD *out of offshore use* (MAS Notice 757) so non-residents can't accumulate SGD funding to short it — by 2002 only the two anti-speculation rules remained, and the of
+- **[[Pales 2008 Liquidity Index]]** ★★★ · HUN
+  - A reproducible recipe for a single market-liquidity index across the four core HUF markets (EUR/HUF spot, USD/HUF FX-swap, govt bonds, interbank) built from 16 normalised series (bid-ask, return-to-vo
+- **[[Rossini 2011 Capitalflows Forex]]** ★★★ · PER
+  - A partially-dollarized central bank can absorb capital-inflow surges with *discretionary, no-target* sterilized FX intervention — Peru bought US$8.7bn pre-Lehman, sold US$8.0bn during the acute 2009 c
+- **[[Abmf 2016 Singapore Bond Market Structure]]** ★★ · SGP
+  - Not a research paper but the canonical *plumbing map* of the SGD bond market — SGS issued by **uniform-price auction to 13 Primary Dealers only** (investors cannot bid directly), foreign entities supp
+- **[[Castillo 2009 Passthrough Dollarization]]** ★★ · PER
+  - Peru's PEN exchange rate lives in two Markov regimes (calm vs crisis-driven high-volatility), and BCRP intervention is consistent with damping volatility — but post-2004 intervention shifted to almost
+- **[[Hkma 2025 Hongkong Bondmarket]]** ★★ · HKG, CHN
+  - A market-structure snapshot, not an alpha study: HK's three bond segments (HKD US$259bn / CNH US$230bn outstanding / G3 US$534bn) plus Bond Connect (Northbound ADT RMB39bn = 61% of all foreign onshore
+- **[[Legco 2007 Hk Linkedexchangerate]]** ★★ · HKG, USA
+  - The institutional rulebook for the HKD currency board: the HKD is pinned to USD at 7.80 inside a hard 7.75–7.85 convertibility zone, so cross-border flows are absorbed by the **monetary base and inter
+- **[[Nomura 2018 Pse Rising To New Heights]]** ★★ · PHL
+  - A PSE market-review article: in 2017 the PSEi closed at a record **8,558.42 (+25.1% YoY)** with **net foreign buying of PHP 56.21bn (up from PHP 2.80bn in 2016, +1,907%)** — and it lays out the *micro
+- **[[Asjp Uae Financial Development Efficiency]]** ★ · ARE
+  - A long-run ARDL link from stock-market capitalization to GDP per capita in the UAE (long-run KB coefficient +0.827, t=3.26, p=0.006), but the short-run effect is statistically insignificant — a macro 
+- **[[Cud Adx Stock Price Determinants Ols]]** ★ · ARE
+  - A pooled OLS on the 15 FADX15 constituents (2019-2024) where the ONLY robust price driver is the PER×market-cap interaction (β=8.83e-06, t=23.2, p<0.001, R²=0.897) — stand-alone PER is significantly *
+
+---
+Related: [[Literature Index]] · [[Alpha Engine]] · [[Gravity Index]]

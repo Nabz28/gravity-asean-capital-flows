@@ -1,0 +1,10 @@
+https://www.nber.org/system/files/working_papers/w12560/w12560.pdf	warnock_2006_uscapitalflows.pdf
+https://www.nber.org/system/files/working_papers/w23759/w23759.pdf	du_2017_treasurypremium.pdf
+https://www.nber.org/system/files/chapters/c0121.pdf	gourinchas_2007_exorbitantprivilege.pdf
+http://helenerey.eu/content/_documents/duty_23_10_2017.pdf	gourinchas_2017_exorbitantduty.pdf
+https://www.nber.org/system/files/working_papers/w24673/w24673.pdf	maggiori_2018_currencyallocation.pdf
+https://www.federalreserve.gov/pubs/ifdp/2012/1041/ifdp1041.pdf	beltran_2012_foreignholdingsyields.pdf
+https://www.nber.org/system/files/working_papers/w30476/w30476.pdf	ahmed_2022_dollarreservesyields.pdf
+https://www.nber.org/system/files/working_papers/w29327/w29327.pdf	mirandaagrippino_2021_globalfinancialcycle.pdf
+http://www.helenerey.eu/Content/_Documents/MirandaAgrippino_Rey_Handbook.pdf	mirandaagrippino_2022_gfc_handbook.pdf
+https://www.dallasfed.org/~/media/documents/research/international/wpapers/2024/0430.pdf	bertaut_2024_foreigntreasuryholdings.pdf

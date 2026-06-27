@@ -1,0 +1,81 @@
+# Push-Pull Determinants Index
+
+Gravity literature sorted into **Push-Pull Determinants** — 37 papers, ranked by relevance. Part of [[Literature Index]] · [[Gravity Index]].
+
+- **[[Cerutti Claessens Puy 2015]]** ★★★★★ · global
+  - It is not a country's fundamentals but the *composition of its foreign investor base* that sets its sensitivity to global push factors — going from zero to perfect correlation with global funds/banks 
+- **[[Cerutticlaessensrose 2017 Globalfinancialcycle]]** ★★★★★ · global
+  - The Global Financial Cycle (VIX + common factors) explains **less than a quarter** of the variation in capital flows — typical push-factor R² is **<0.15**, even <0.10 — so most flow variation is idios
+- **[[Forbeswarnock 2012 Capitalflowwaves]]** ★★★★★ · global
+  - Global risk (VXO/VIX) is the **only** variable that consistently predicts all four extreme-flow episode types — high risk → more stops/retrenchment, fewer surges/flight — while domestic fundamentals a
+- **[[Fratzscher 2012 Pushpull]]** ★★★★★ · global, USA, EUR
+  - During the 2007-08 crisis common ("push") factors drove **~73% of net portfolio flows for the median country**, but the sign of the risk channel **flipped** — higher VIX pulled capital *into* EMEs pre
+- **[[Koepke 2019 Survey]]** ★★★★★ · global
+  - Across 40+ studies: **push factors dominate portfolio flows, pull factors dominate banking flows, FDI is least driven by either** — and within drivers, **global risk aversion (VIX) and mature-economy 
+- **[[Ahmedzlate 2013 Bravenewworld]]** ★★★★ · IND, IDN, KOR, MYS
+  - In the post-crisis regime, a 1pp rise in the EME–US policy-rate differential pulls in ~0.7% of GDP in net inflows (vs. ~0 pre-crisis) and the VIX sensitivity of portfolio flows jumps ~70% — the *sensi
+- **[[Bayangos 2021 Crossborder Bank Flows]]** ★★★★ · PHL, USA
+  - Using a unique bank-level panel of 55–58 internationally-active Philippine banks (2015Q1–2020Q2, GMM), cross-border bank positions are driven by both **push** (VIX risk appetite, advanced-economy GDP 
+- **[[Bayangos 2022 What Drives Crossborder]]** ★★★★ · PHL, USA
+  - The published version of the BSP bank-level cross-border-flow study (55–58 PHL banks, 2015Q1–2020Q4, N≈1,982) — now printing the actual GMM coefficients: VIX **−0.066***, BSP-Fed spread **−0.216*** on
+- **[[Bot 2008 Thailand Rising Capital Flows Bis44]]** ★★★★ · THA
+  - When Thailand slapped a 30% unremunerated reserve requirement (URR) on debt inflows on 18 Dec 2006, the SET index fell -14.8% in one day (730.55 → 622.14) on a record 25bn-baht foreign one-day sell-of
+- **[[Bot 2013 Determinants Capital Inflows Thailand]]** ★★★★ · THA
+  - In a monthly OLS of foreign net baht purchases (Jul 2007–Sep 2012), **risk sentiment beats fundamentals** — ΔVIX (-0.371) and expected baht appreciation (+0.621) are the dominant drivers (18% + 15% of
+- **[[Cdedse Wp225 Fpi Determinants]]** ★★★★ · IND
+  - Over 1995M10-2011M10, India's monthly net FPI rises with the BSE Sensex (LR coef .000368, p=.002) and an appreciating NEER (+.183, p=.004), falls with EM-MSCI (−.0051, p=.021) and FX-volatility (−.379
+- **[[Cowan 2007 Borrowing Capital Controls Exchange Rate]]** ★★★★ · CHL, global
+  - The exchange-rate REGIME, not capital controls, drives debt inflows — fixed/managed regimes grow external debt 27–32 pp more over 1991–97 (coef ~0.27 fixed, ~0.24 managed in change-in-debt/GDP), becau
+- **[[Degregorio 2000 Controls Capital Inflows]]** ★★★★ · CHL, global
+  - Chile's URR/*encaje* shifted debt composition toward longer maturity (short-term debt 19.4%→4.8% of total, 1991→97; a permanent 30% URR cuts short-term flows ~US$750m and raises long-term ~US$1300m) b
+- **[[Ec 2024 Hungary Indepth Review]]** ★★★★ · HUN
+  - Hungary's external deficit was financed almost entirely by *debt-generating* portfolio/bond inflows (6.3% of GDP in the 4 quarters to Q3-2023) with net FDI of just 0.2% of GDP — the canonical "hot-mon
+- **[[Ecb 2012 Wp1468 Timevarying Determinants Em Portfolio Flows]]** ★★★★ · global, BRA, RUS, IND
+  - The drivers of EM equity flows are **not stable** — a Kalman-filter time-varying-coefficient model lifts R² from **0.25 (static) to 0.64**, and the regime story is sharp: in moderate stress investors 
+- **[[Eichengreengupta 2014 Taperingtalk]]** ★★★★ · global, BRA, IND, IDN
+  - In the 2013 taper tantrum, the **size/liquidity of a country's financial market** — not its macro fundamentals — predicted who got hit; better fundamentals provided NO insulation, and larger markets s
+- **[[Forbeswarnock 2021 Wavesorripples]]** ★★★★ · global
+  - Post-GFC, the surge/stop/flight/retrenchment episodes became smaller "ripples" not "waves," and crucially **global risk (VXO) and global growth lost their significance entirely as drivers in the 2010–
+- **[[Koepke 2018 Fedpolicyexpectations]]** ★★★★ · global, USA
+  - It is the **surprise**, not the level, of Fed policy that moves EM flows — a +1pp shift in the **fed funds rate expected 3 years out** cuts EM portfolio flows by **~$15bn** (BoP) / **$11.5bn short-run
+- **[[Maggiori 2018 Currencyallocation]]** ★★★★ · USA, EUR, CAN, GBR
+  - Currency of denomination — not issuer nationality — is the dominant predictor of who holds a bond; home-currency-bias R² ≈ 2× home-country-bias R², and after 2008 the dollar's cross-border corporate-b
+- **[[Mercadopark 2011 Developingasia]]** ★★★★ · global, IDN, CHN, IND
+  - For developing Asia, **PULL factors dominate** both the size and volatility of capital flows — per-capita income growth, trade openness, and rising stock-market cap drive inflows, while a higher stock
+- **[[Nbp Wp365 Monetary Transmission Poland]]** ★★★★ · POL, USA
+  - Variance decomposition of the monthly PLN/USD (Jan-2000–Oct-2022) is **67% global factor, 15% regional, 18% domestic** — and domestic monetary-policy shocks explain only **R²≈2.4%** of daily PLN/USD m
+- **[[Setser 2024 Egypt Economic Crisis]]** ★★★★ · EGY
+  - Egypt has run ~one balance-of-payments crisis per decade since 1952 (eight total), each following the same script — overvalued peg → reserve drain → parallel-market premium >100% → step devaluation of
+- **[[Babecky 2005 Czech Beer Equilibrium]]** ★★★ · CZE, DEU
+  - Over 1994-2004 the koruna was on average ~7% undervalued vs its BEER (up to ~12% on the Johansen estimate); the robust fundamental drivers are the productivity differential, real interest rate differe
+- **[[Bankindonesia 2009 Capital Flows Bis44]]** ★★★ · IDN
+  - A Bank Indonesia insider history of Indonesia's capital-flow cycle from the 1989 liberalization through the 1997-98 crash (rupiah IDR 2,500→16,000/USD, GDP -13.7%, inflation 77.6%) to the 2002-07 port
+- **[[Bankindonesia 2015 Financial Intermediation Bis83]]** ★★★ · IDN, USA
+  - Bank Indonesia's deputy governor shows that in a shallow, bank-based economy, global QE/normalization transmits *through portfolio flows into government bonds and equities* — foreign bond ownership ro
+- **[[Bayangos 2017 Capital Flow Measures]]** ★★★ · CHN, HKG, IND, IDN
+  - Across 9 Asian EMs (2004Q1–2015Q4, dynamic-panel GMM), tightening capital-inflow restrictions and domestic macroprudential policy both *significantly curb* real bank credit, housing credit and house p
+- **[[Bok Bis44 Capital Flows Korea]]** ★★★ · KOR
+  - A central-bank field guide to the *plumbing* of Korean flows — the dominant channel through 2006–07 was not equity (foreigners net-SOLD equities **−$52.4bn** over 2006–07) but a **CIP-arbitrage bond-a
+- **[[Chow 2008 Managing Capital Flows Singapore]]** ★★★ · SGP
+  - Singapore's flow story is *net FDI in, net portfolio + bank-lending out*, so volatile reversible inflow is structurally small — yet contagion still bit hard in 1997–98 (**Straits Times Index −60%, pro
+- **[[Epu Poland Zloty Uncertainty]]** ★★★ · POL, EUR, USA, CHE
+  - A newly built **EPU Poland** news index has a positive, almost-always-significant effect on PLN depreciation against EUR/USD/CHF (PLN/EUR GARCH(1,1) local-EPU coeff **+0.0078, p≈0.04**), and **local**
+- **[[Marcel 2019 Capital Flows Migration Risks]]** ★★★ · CHL
+  - Chile's deliberate "orthodox" defense against volatile capital flows is a free-floating CLP + capital-account openness + institutional-investor base (pension/mutual/insurance AUM ~1% of GDP in 1984 → 
+- **[[Rossini 2008 Capital Inflows Peru]]** ★★★ · PER
+  - Peru's 1998–99 sudden stop cut annual capital inflows to 1% of GDP (USD 583m, ~10% of 1997's USD 5,805m) and doubled the EMBI spread from 500→1,100bp in under a month, yet a highly-dollarized Peru avo
+- **[[Unctad 2005 Malaysia 1998 Controls]]** ★★★ · MYS, IDN, KOR, THA
+  - A pure portfolio-flow crisis: ~RM30bn (~1/5 of annual GNP) of foreign portfolio money fled Malaysia's stock market in the last three quarters of 1997, driving the KLCI from ~1,300 (Feb 1997) to 262 (S
+- **[[Vargas 2009 Capital Flows Financial Assets Colombia]]** ★★★ · COL, USA
+  - Colombia's mid-2000s inflow boom was FDI-led (oil/mining FDI 19.6%→41% of total; FDI ~2.9%→~6% of GDP) with tiny portfolio flows, yet domestic asset markets stayed *vulnerable* because in stress "many
+- **[[Yap 2008 Managing Capital Flows Philippines]]** ★★★ · PHL
+  - A VECM on quarterly 1989Q1–2007Q2 data finds Philippine capital inflows are mostly **"push"-driven** (global liquidity / weak-USD), raise reserves and cause peso *real* appreciation but have **negligi
+- **[[Bsp 2008 Capital Flows Financial Assets]]** ★★ · PHL, USA
+  - A BSP descriptive account of the Philippines' 2000–07 capital-flow surge showing that **foreign portfolio flows are by far the most volatile inflow** (coefficient of variation 97.0 vs 6.3 for exports)
+- **[[Egypt Brics 2024 Fxcrisis]]** ★★ · EGY
+  - A 24-obs annual ARDL on Egypt finds NO long-run cointegration between net foreign assets and BRICS-integration variables (F=2.659 < I(1) bound 4.01), so the headline "BRICS will fix the FX crisis" cla
+- **[[Nbp Bis 2011 Exchange Rate Monetary Policy Poland]]** ★★ · POL
+  - Under inflation targeting the NBP does **not** target the zloty (interest rates don't respond to FX — Frömmel-Schobert 2006, Vasicek 2009) and intervened only **twice in 23 years (1998 and once on 9-A
+
+---
+Related: [[Literature Index]] · [[Alpha Engine]] · [[Gravity Index]]

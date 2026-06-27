@@ -1,0 +1,8 @@
+https://www.nber.org/system/files/working_papers/w22161/w22161.pdf	da_2016_coordinated_noise_trading.pdf
+https://www.nber.org/system/files/working_papers/w7645/w7645.pdf	degregorio_2000_controls_capital_inflows.pdf
+https://www.bcentral.cl/documents/33528/133326/DTBC_962.pdf	jara_2022_fx_intervention_effectiveness.pdf
+https://www.bis.org/review/r190919c.pdf	marcel_2019_capital_flows_migration_risks.pdf
+https://www.bcentral.cl/documents/33528/133326/DTBC_430.pdf	cowan_2007_sudden_stops_chile_1998.pdf
+https://www.nber.org/system/files/chapters/c0154/c0154.pdf	cowan_2007_borrowing_capital_controls_exchange_rate.pdf
+https://repository.uncw.edu/bitstreams/505fb0fa-b3b3-4289-8d93-2866b1bac6a6/download	uncw_determinants_chilean_peso.pdf
+https://mpra.ub.uni-muenchen.de/105056/1/MPRA_paper_105056.pdf	pincheira_forecasting_with_chilean_exchange_rate.pdf

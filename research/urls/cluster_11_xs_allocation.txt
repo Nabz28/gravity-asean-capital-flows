@@ -1,0 +1,93 @@
+# Cluster 11 — Cross-Sectional Country / Asset Allocation — source URLs
+# Format: one paper per block. PRIMARY = canonical/journal link; OA PDF = free full text.
+# Verified-live PDFs noted. SSRN/MDPI abstract pages 403 to bots but work in-browser.
+
+## 1. Asness, Moskowitz & Pedersen (2013) — Value and Momentum Everywhere — JF 68(3)
+PRIMARY  https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.12021
+DOI      10.1111/jofi.12021
+OA_PDF   https://w4.stern.nyu.edu/facdir/lpederse/papers/ValMomEverywhere.pdf   [verified live PDF]
+AQR      https://www.aqr.com/Insights/Research/Journal-Article/Value-and-Momentum-Everywhere
+
+## 2. Moskowitz, Ooi & Pedersen (2012) — Time Series Momentum — JFE 104(2)
+PRIMARY  https://ideas.repec.org/a/eee/jfinec/v104y2012i2p228-250.html
+DOI      10.1016/j.jfineco.2011.11.003
+OA_PDF   https://w4.stern.nyu.edu/facdir/lpederse/papers/TimeSeriesMomentum.pdf
+AQR      https://www.aqr.com/Insights/Research/Journal-Article/Time-Series-Momentum
+DATA     https://www.aqr.com/Insights/Datasets/Time-Series-Momentum-Original-Paper-Data
+
+## 3. Koijen, Moskowitz, Pedersen & Vrugt (2018) — Carry — JFE 127(2)
+PRIMARY  https://econpapers.repec.org/RePEc:eee:jfinec:v:127:y:2018:i:2:p:197-225
+DOI      10.1016/j.jfineco.2017.11.002
+OA_PDF   https://www.nber.org/system/files/working_papers/w19325/w19325.pdf
+OA_PDF2  https://research-api.cbs.dk/ws/portalfiles/portal/57294842/lasse_heje_pedersen_et_al_carry_acceptedmanuscript.pdf
+SSRN     https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2298565
+
+## 4. Asness, Frazzini & Pedersen (2019) — Quality Minus Junk — Rev. Acct. Studies 24(1)
+PRIMARY  https://link.springer.com/article/10.1007/s11142-018-9470-2
+DOI      10.1007/s11142-018-9470-2
+OA_PDF   http://www.econ.yale.edu/~shiller/behfin/2013_04-10/asness-frazzini-pedersen.pdf
+SSRN     https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2312432
+
+## 5. Frazzini & Pedersen (2014) — Betting Against Beta — JFE 111(1)
+PRIMARY  https://econpapers.repec.org/RePEc:eee:jfinec:v:111:y:2014:i:1:p:1-25
+DOI      10.1016/j.jfineco.2013.10.005
+OA_PDF   https://pages.stern.nyu.edu/~lpederse/papers/BettingAgainstBeta.pdf
+
+## 6. Bhojraj & Swaminathan (2006) — Macromomentum: Intl Equity Indices — J. Business 79(1)  [journal PAYWALLED]
+PRIMARY  https://www.jstor.org/stable/10.1086/497416
+DOI      10.1086/497416
+OA_PDF   https://papers.ssrn.com/sol3/papers.cfm?abstract_id=356940   [SSRN free download]
+
+## 7. Zaremba (2019) — Cross-Section of Country Equity Returns: A Review — JRFM 12(4) 165  [OPEN ACCESS]
+PRIMARY  https://www.mdpi.com/1911-8074/12/4/165
+DOI      10.3390/jrfm12040165
+OA_PDF   https://www.mdpi.com/1911-8074/12/4/165/pdf
+SSRN     https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3451465
+
+## 8. Zaremba (2018/2019) — Combining Equity Country Selection Strategies — SSRN WP
+PRIMARY  https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3176555
+OA_PDF   https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3176555   [SSRN free download]
+
+## 9. Fieberg, Liedtke, Zaremba & Cakici (2025) — Factor Model for Country Equity Risk Premia — JBF 171  [ScienceDirect PAYWALLED]
+PRIMARY  https://www.sciencedirect.com/science/article/pii/S0378426624002875
+DOI      10.1016/j.jbankfin.2024.107373
+OA_PDF   https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4228736   [SSRN free working paper]
+
+## 10. Blitz & Van Vliet (2008) — Global Tactical Cross-Asset Allocation — JPM 35(1)
+PRIMARY  https://jpm.pm-research.com/content/35/1/23
+DOI      10.3905/JPM.2008.35.1.23
+OA_PDF   https://elmwealth.com/wp-content/uploads/2017/06/robeco_am_paper.pdf   [verified live PDF]
+SSRN     https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1079975
+REPEC    https://repub.eur.nl/pub/12598
+
+## 11. Asness, Ilmanen, Israel & Moskowitz (2015) — Investing with Style — JOIM 13(1)
+PRIMARY  https://joim.com/investing-with-style/
+OA_PDF   https://images.aqr.com/-/media/AQR/Documents/Insights/Journal-Article/JOIM-Investing-With-Style.pdf
+
+## 12. Gupta & Kelly (2019) — Factor Momentum Everywhere — JPM 45(3)
+PRIMARY  https://jpm.pm-research.com/content/45/3/13.short
+DOI      10.3905/jpm.2019.45.3.013
+OA_PDF   https://images.aqr.com/-/media/AQR/Documents/Insights/Journal-Article/Factor-Momentum-Everywhere-JPM-Quant-19.pdf
+SSRN     https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3300728
+
+## 13. Asness, Chandra, Ilmanen & Israel (2017) — Contrarian Factor Timing is Deceptively Difficult — JPM 43(5)
+PRIMARY  https://jpm.pm-research.com/content/43/5/72
+DOI      10.3905/jpm.2017.43.5.072
+OA_PDF   https://www.aqr.com/Insights/Research/Journal-Article/Contrarian-Factor-Timing-is-Deceptively-Difficult
+SSRN     https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2928945
+
+## 14. Baltussen, Swinkels & Van Vliet (2021) — Global Factor Premiums — JFE 142(3)  [ScienceDirect PAYWALLED]
+PRIMARY  https://econpapers.repec.org/RePEc:eee:jfinec:v:142:y:2021:i:3:p:1128-1154
+DOI      10.1016/j.jfineco.2021.06.030
+OA_PDF   https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3325720   [SSRN free download]
+DATA     https://datarepository.eur.nl/articles/dataset/Global_Factor_Premiums_dataset_with_raw_data_series/14237024
+
+## 15. Geczy & Samonov (2017) — Two Centuries of Multi-Asset Momentum — SSRN WP
+PRIMARY  https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2607730
+OA_PDF   https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2607730   [SSRN free download]
+MIRROR   https://www.smallake.kr/wp-content/uploads/2018/05/SSRN-id2607730.pdf
+
+## 16. Ilmanen (2011) — Expected Returns (Wiley book)  [BOOK — no free full PDF]
+PRIMARY  https://www.wiley.com/en-us/Expected+Returns%3A+An+Investor%27s+Guide+to+Harvesting+Market+Rewards-p-9781119990727
+ISBN     978-1-119-99072-7
+NOTE     No legitimate free full text; use Ilmanen's free "Understanding Expected Returns" article series / AQR pieces as a proxy.

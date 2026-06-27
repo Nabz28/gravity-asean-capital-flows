@@ -1,0 +1,101 @@
+# Cluster 06 — Diebold-Yilmaz Connectedness & Spillover Networks
+# Format: [STATUS] Citation
+#   OA PDF lines are direct-download where verified. SD = ScienceDirect-only VoR. PAYWALLED = journal gated.
+
+## A. Core methodology
+[OA] Diebold & Yilmaz (2009) Measuring Financial Asset Return & Volatility Spillovers — Economic Journal 119(534):158-171
+  Landing: https://academic.oup.com/ej/article-abstract/119/534/158/5089555
+  OA PDF:  http://www.ssc.upenn.edu/~fdiebold/papers/paper75/DY2final.pdf
+  NBER:    https://www.nber.org/papers/w13811
+  DOI:     10.1111/j.1468-0297.2008.02208.x
+
+[SD] Diebold & Yilmaz (2012) Better to Give than to Receive — Int. J. Forecasting 28(1):57-66
+  Landing (SD): https://www.sciencedirect.com/science/article/abs/pii/S016920701100032X
+  OA PDF (SSRN WP): https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1536123
+  DOI:     10.1016/j.ijforecast.2011.02.006
+
+[SD] Diebold & Yilmaz (2014) On the Network Topology of Variance Decompositions — J. Econometrics 182(1):119-134
+  Landing (SD): https://www.sciencedirect.com/science/article/abs/pii/S0304407614000037
+  OA PDF (author, verified): https://www.sas.upenn.edu/~fdiebold/papers/paper106/dieboldandyilmaz2011.pdf
+  NBER:    https://www.nber.org/papers/w17490
+  DOI:     10.1016/j.jeconom.2014.04.012
+
+[PAYWALLED/SD] Pesaran & Shin (1998) Generalized Impulse Response Analysis — Economics Letters 58(1):17-29
+  Landing (SD): https://www.sciencedirect.com/science/article/abs/pii/S0165176598000099
+  Preprint rec: https://pure.york.ac.uk/portal/en/publications/generalised-impulse-response-analysis-in-linear-multivariate-mode/
+  DOI:     10.1016/S0165-1765(97)00214-0
+
+[OA] Diebold & Yilmaz (2022/23) On the Past, Present, and Future of the DY Approach — arXiv
+  OA PDF:  https://arxiv.org/pdf/2211.04184
+  Abstract: https://arxiv.org/abs/2211.04184
+
+## B. Refinements & extensions
+[OA] Antonakakis, Chatziantoniou & Gabauer (2020) Refined Measures of Dynamic Connectedness (TVP-VAR) — JRFM 13(4):84
+  OA PDF (MDPI): https://www.mdpi.com/1911-8074/13/4/84
+  OA PDF (MPRA, verified): https://mpra.ub.uni-muenchen.de/78282/1/MPRA_paper_78282.pdf
+  DOI:     10.3390/jrfm13040084
+
+[OA] Baruník & Křehlík (2018) Frequency Dynamics of Financial Connectedness & Systemic Risk — JFEC 16(2):271-296
+  OA PDF (arXiv): https://arxiv.org/pdf/1507.01729
+  Abstract: https://arxiv.org/abs/1507.01729
+  SSRN:    https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2627599
+  DOI:     10.1093/jjfinec/nby001
+
+[OA] Baruník, Kočenda & Vácha (2016) Asymmetric Connectedness on the US Stock Market — J. Financial Markets 27:55-78
+  OA PDF (arXiv): https://arxiv.org/pdf/1308.1221
+  SSRN:    https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2306489
+  Code:    https://github.com/barunik/sam
+  DOI:     10.1016/j.finmar.2015.09.003   [SD for VoR]
+
+[OA] Baruník, Kočenda & Vácha (2017) Asymmetric Volatility Connectedness on the Forex Market — JIMF 77:39-56
+  OA PDF (arXiv): https://arxiv.org/pdf/1607.08214
+  SSRN:    https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2815151
+  Code:    https://github.com/barunik/sam2N
+  DOI:     10.1016/j.jimonfin.2017.06.003   [SD for VoR]
+
+## C. Applications — networks, banks, sovereigns
+[OA] Demirer, Diebold, Liu & Yilmaz (2018) Estimating Global Bank Network Connectedness — J. Applied Econometrics 33(1):1-15
+  OA PDF (author, verified): https://www.sas.upenn.edu/~fdiebold/papers2/DDLYpaper.pdf
+  NBER:    https://www.nber.org/papers/w23140
+  DOI:     10.1002/jae.2585
+
+[PAYWALLED] Diebold & Yilmaz (2016) Trans-Atlantic Equity Volatility Connectedness — JFEC 14(1):81-127
+  Landing:  https://academic.oup.com/jfec/article/14/1/81/2412318
+  OA PDF (SSRN WP): https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3680198
+  DOI:     10.1093/jjfinec/nbv021
+
+[SD] Bostancı & Yilmaz (2020) How Connected is the Global Sovereign Credit Risk Network? — J. Banking & Finance 113:105761
+  Landing (SD): https://www.sciencedirect.com/science/article/abs/pii/S0378426620301552
+  OA PDF (SSRN WP): https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2638908
+  DOI:     10.1016/j.jbankfin.2020.105761
+
+## D. Applications — capital / portfolio flows (closest to A3)
+[SD] Bathia, Demirer, Ferrer & Raheem (2023) Cross-border Capital Flows & Information Spillovers (EM equity & FX) — JIMF 139:102795
+  Landing (SD): https://www.sciencedirect.com/science/article/abs/pii/S0261560623001493
+  OA repo (check View/Open): https://qmro.qmul.ac.uk/xmlui/handle/123456789/91102
+  DOI:     10.1016/j.jimonfin.2023.102795
+
+[OA] SEACEN WP 04/2022 — Portfolio Capital Flows & the US Dollar (time & frequency connectedness)
+  OA PDF (verified, 43pp): https://www.seacen.org/publications/RePEc/702001-100482-PDF.pdf
+  RePEc:   https://ideas.repec.org/p/sea/wpaper/wp48.html
+  Journal VoR (SD): https://www.sciencedirect.com/science/article/abs/pii/S1057521923002703
+
+## E. Applications — Asian / ASEAN equity & FX
+[PAYWALLED] Mateus, Bagirov & Mateus (2024) Return & Volatility Connectedness — East & SE Asian equity (ASEAN5+5) — IRF 24(1):83-103
+  Landing:  https://onlinelibrary.wiley.com/doi/10.1111/irfi.12435
+  DOI:     10.1111/irfi.12435
+
+[PAYWALLED] Kuo & Chiang (2025) Spillover Effects & Network Connectedness: US & Asia — Rev. Quant. Fin. & Acc. 64(1)
+  Landing:  https://link.springer.com/article/10.1007/s11156-024-01291-3
+  RG:       https://www.researchgate.net/publication/384015463
+  DOI:     10.1007/s11156-024-01291-3
+
+[OA] Impact of COVID-19 on the Connectedness of Stock Index in ASEAN+3 — Mathematics 10(9):1417 (2022)
+  OA PDF (MDPI gold-OA): https://www.mdpi.com/2227-7390/10/9/1417
+  DOI:     10.3390/math10091417
+
+## Tooling
+ConnectednessApproach (R, Gabauer): https://gabauerdavid.github.io/ConnectednessApproach/
+frequencyConnectedness (R, Baruník-Křehlík): https://github.com/tomaskrehlik/frequencyConnectedness
+SAM / SAM2N (MATLAB): https://github.com/barunik/sam , https://github.com/barunik/sam2N
+Diebold-Yilmaz indices hub: https://financialconnectedness.org/

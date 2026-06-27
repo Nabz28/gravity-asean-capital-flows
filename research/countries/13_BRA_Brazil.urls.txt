@@ -1,0 +1,8 @@
+https://www.bcb.gov.br/pec/wps/ingl/wps58.pdf	tabak_2002_foreign_capital_random_walk.pdf
+https://www.imf.org/external/np/res/seminars/2014/arc/pdf/chamon_garcia.pdf	chamon_garcia_2016_capital_controls_effective.pdf
+https://www.nber.org/papers/w18052	forbes_2016_bubble_thy_neighbor.pdf
+https://periodicos.fgv.br/rbfin/article/download/85468/82738/200073	fpi_flows_expectations_brazilian_stock_market.pdf
+https://www.anpec.org.br/sul/2019/submissao/files_I/i5-6fa58037b1d4878946ea23f042558497.pdf	anpec_2019_news_sentiment_fpi_brazil.pdf
+https://www.bcb.gov.br/pec/wps/ingl/wps509.pdf	gonzalez_2019_hedger_of_last_resort.pdf
+https://www.bcb.gov.br/pec/wps/ingl/wps124.pdf	tabak_stock_prices_exchange_rates_brazil.pdf
+https://www.bcb.gov.br/pec/wps/ingl/wps525.pdf	bcb_wp525_long_term_stock_returns_brazil.pdf

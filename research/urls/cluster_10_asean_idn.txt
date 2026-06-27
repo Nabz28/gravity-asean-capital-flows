@@ -1,0 +1,68 @@
+# Cluster 10 — ASEAN & Indonesia portfolio-flow / market-structure
+# Format: one OA-PDF or landing URL per line. [OA]=open PDF verified live, [OA?]=open but fetch blocked/verify in browser, [PAYWALL]=subscriber/ScienceDirect, [LANDING]=abstract/landing page.
+
+# 1. BI WP/03/2022 — Dynamics of Foreign Capital Flows in Indonesia (SBN, bond market, bank stability)
+https://www.bi.go.id/en/publikasi/kajian/Documents/WP_03_2022.pdf  # [OA]
+https://publication-bi.org/repec/idn/wpaper/WP032022.pdf  # [OA] mirror
+https://ideas.repec.org/p/idn/wpaper/wp032022.html  # [LANDING]
+
+# 2. Ebeke & Lu (IMF WP/14/29) — EM LCY bond yields & foreign holdings (fortune or misfortune?)
+https://www.imf.org/external/pubs/ft/wp/2014/wp1429.pdf  # [OA?]
+https://www.elibrary.imf.org/view/journals/001/2014/029/001.2014.issue-029-en.xml  # [LANDING]
+https://www.sciencedirect.com/science/article/abs/pii/S0261560615001217  # [PAYWALL] JIMF journal version
+
+# 3. Sulistiono & Ishida (2019) — Finding the Driver: Indonesian Government Bond Market
+https://ideas.repec.org/a/wsi/serxxx/v64y2019i03ns0217590816500193.html  # [PAYWALL] World Scientific (SER)
+
+# 4. (2024) Net purchase by foreign investors & stock returns — Indonesia (Economic Modelling)
+https://www.sciencedirect.com/science/article/abs/pii/S0264999324000865  # [PAYWALL + ScienceDirect]
+
+# 5. Danila et al. (2023) — Do Foreign Fund Flows Influence the Stock Market Index? Indonesia (SAGE Open)
+https://journals.sagepub.com/doi/full/10.1177/21582440231201485  # [OA] CC BY 4.0
+
+# 6. Vo (2011) — Foreign Ownership in the Vietnam Stock Market (SSRN)
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1774937  # [OA?] SSRN
+
+# 7. Vo (2017) — Foreign investors & stock price informativeness, Vietnam (RIBAF)
+https://www.sciencedirect.com/science/article/abs/pii/S0275531917303021  # [PAYWALL + ScienceDirect]
+
+# 8. Vo (2015) — Foreign ownership & stock return volatility, Vietnam (JMFM)
+https://www.sciencedirect.com/science/article/abs/pii/S1042444X15000225  # [PAYWALL + ScienceDirect]
+
+# 9. VinaCapital (2025) — Vietnam EM upgrade (FTSE Sep 2026) research note + FOL explainer
+https://vinacapital.com/wp-content/uploads/2025/10/VinaCapital-Insights-Vietnams-emerging-market-upgrade-Reclassification-expected-in-September-2026.pdf  # [OA] institutional
+https://vinacapital.com/wp-content/uploads/2022/08/VinaCapital-Insights-Understanding-Vietnams-Foreign-Ownership-Limits-FOLs.pdf  # [OA] institutional
+
+# 10. (2017) Sentiment, foreign equity flows & returns — Thailand SET (RIBAF)
+https://www.sciencedirect.com/science/article/abs/pii/S0275531916303129  # [PAYWALL + ScienceDirect]
+
+# 11. Equity fund flows & SET returns over the business cycle — Thailand (NER / ThaiJo)
+https://so06.tci-thaijo.org/index.php/NER/article/view/275807  # [OA?] ThaiJo
+
+# 12. BNM (2009) — Capital flows & financial assets, Malaysia (BIS Papers No. 44)
+https://www.bis.org/publ/bppdf/bispap44q.pdf  # [OA]
+
+# 13. Yap (2008) — Managing Capital Flows: The Case of the Philippines (ADBI DP 91)
+https://www.adb.org/sites/default/files/publication/156730/adbi-dp91.pdf  # [OA?]
+https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=e753332681fa95e8032fd4aa87016b05ec988105  # [OA] mirror
+
+# 14. BSP (2009) — Capital flows & financial assets, Philippines (BIS Papers No. 44)
+https://www.bis.org/publ/bppdf/bispap44t.pdf  # [OA]
+
+# 15. BSP WP 2016-02 — Spillovers in ASEAN-5 Equity Markets
+https://www.bsp.gov.ph/Media_And_Research/WPS/WPS201602.pdf  # [OA]
+
+# 16. Koepke (2019) — What Drives Capital Flows to EMs? A Survey (JoES)
+https://mpra.ub.uni-muenchen.de/75887/1/MPRA_paper_75887.pdf  # [OA] MPRA WP version
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2569249  # [OA?] SSRN
+https://onlinelibrary.wiley.com/doi/10.1111/joes.12273  # [PAYWALL] Wiley journal
+
+# --- Supplementary / corroborating ---
+# IMF WP/10/88 — Foreign Participation in EM LCY Bond Markets (Peiris)
+https://www.imf.org/external/pubs/ft/wp/2010/wp1088.pdf  # [OA?]
+# BIS WP 391 — EM local-currency bonds: diversification & stability
+https://www.bis.org/publ/work391.pdf  # [OA]
+# ADB EWP 464 — Managing Capital Flows in Asia: An Overview
+https://www.adb.org/sites/default/files/publication/176836/ewp-464.pdf  # [OA?]
+# SEACEN RP100 Ch.2 — Global Liquidity and the Impact on SEACEN Economies
+https://www.seacen.org/file/file/2017/RP100/2-Chapter-2-NBC.pdf  # [OA?]

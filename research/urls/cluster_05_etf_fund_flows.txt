@@ -1,0 +1,80 @@
+# Cluster 05 — ETF & Fund Flows — direct OA PDF / landing URLs
+# Format: [#] Short cite | OA PDF (preferred) | landing page
+# Verified-live PDFs noted. SD = ScienceDirect paywall.
+
+# 1. Converse, Levy-Yeyati & Williams (2023) RFS — ETFs Amplify GFC in EM
+https://www.federalreserve.gov/econres/ifdp/files/ifdp1268.pdf
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3625087
+https://www.scu.edu/media/leavey-school-of-business/economics/wcwif/ConverseLevy-YeyatiWilliams.pdf
+https://academic.oup.com/rfs/article-abstract/36/9/3423/7048682
+
+# 2. Ben-David, Franzoni & Moussawi (2018) JF — Do ETFs Increase Volatility?
+https://www.nber.org/papers/w20071
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1967599
+https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.12727
+
+# 3. Brown, Davies & Ringgenberg (2021) Rev of Finance — ETF Arbitrage, Non-Fundamental Demand & Return Predictability
+https://assets.super.so/e46b77e7-ee08-445e-b43f-4ffd88ae0a0e/files/c75bc9e5-6673-438a-b108-97703f2773a9.pdf
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2872414
+https://academic.oup.com/rof/article-abstract/25/4/937/5919085
+
+# 4. Filippou, Gozluklu & Rozental (2024) JBF — ETF Arbitrage & International Diversification
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3287417
+https://wrap.warwick.ac.uk/id/eprint/187469/
+https://www.sciencedirect.com/science/article/abs/pii/S0378426624001882  # SD paywall
+
+# 5. Raddatz, Schmukler & Williams (2017) JIE — International Asset Allocations & Capital Flows: Benchmark Effect
+https://www2.gwu.edu/~iiep/assets/docs/papers/2017WP/WilliamsIIEPWP2017-10.pdf
+https://openknowledge.worldbank.org/server/api/core/bitstreams/a1042793-1244-5aee-aa60-7985ffda7cd3/content
+https://www.sciencedirect.com/science/article/abs/pii/S0022199617300739  # SD paywall
+
+# 6. Pandolfi & Williams (2019) JFE — Capital Flows & Sovereign Debt Markets: Index Rebalancings
+https://lorenzopandolfi.net/wp-content/uploads/2025/11/pandolfi_williams_2019.pdf
+https://ideas.repec.org/a/eee/jfinec/v132y2019i2p384-403.html  # SD paywall
+
+# 7. Da & Shive (2018) Eur Financial Mgmt — ETFs & Asset Return Correlations
+https://academicweb.nd.edu/~zda/etf.pdf
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2158361
+https://onlinelibrary.wiley.com/doi/abs/10.1111/eufm.12137
+
+# 8. Petajisto (2017) Financial Analysts Journal — Inefficiencies in the Pricing of ETFs
+http://www.petajisto.net/papers/etf28.pdf
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2000336
+https://www.tandfonline.com/doi/abs/10.2469/faj.v73.n1.7
+
+# 9. Jiang, Vayanos & Zheng (2020 WP) — Tracking Biased Weights: Value-Weighted Indexing
+https://www.fmg.ac.uk/sites/default/files/2020-12/DP823.pdf
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3753963
+https://www.nber.org/papers/w28253  # companion: Passive Investing & Rise of Mega-Firms
+
+# 10. Bhattacharya & O'Hara (2018 WP) — Can ETFs Increase Market Fragility?
+https://conference.nber.org/confer/2016/SI2016/AP/Bhattacharya_O'Hara.pdf
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2740699
+
+# 11. Broman & Shum (2018) Financial Review — Relative Liquidity, Fund Flows & Short-Term Demand
+https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/fire.12159
+https://www.markusbroman.com/research
+
+# 12. Broman (2020) JIFMIM — The Price of International Equity ETFs: Role of Relative Liquidity  [SD-ONLY CRITICAL]
+https://www.sciencedirect.com/science/article/abs/pii/S1042443120300743  # SD paywall — acquire via institutional access
+https://www.markusbroman.com/research
+
+# 13. Madhavan & Sobczyk (2016) J Investment Mgmt — Price Dynamics & Liquidity of ETFs
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2429509
+
+# 14. Arslanalp, Drakopoulos, Goel & Koepke (2020) IMF WP 20/192 — Benchmark-Driven Investments in EM Bond Markets
+https://www.imf.org/-/media/files/publications/wp/2020/english/wpiea2020192-print-pdf.pdf
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3721217
+
+# 15. Ben-Rephael, Kandel & Wohl (2012) JFE — Measuring Investor Sentiment with Mutual Fund Flows
+https://www.tau.ac.il/sites/coller-english.tau.ac.il/files/RP_219_Wohl_0.pdf
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1267284
+https://www.sciencedirect.com/science/article/abs/pii/S0304405X10001947  # SD paywall
+
+# 16. Rappoport & Tuzun (2020) Fed FEDS 2020-097 — Arbitrage & Liquidity: Panel of ETFs
+https://www.federalreserve.gov/econres/feds/files/2020097pap.pdf
+https://www.federalreserve.gov/econres/feds/arbitrage-and-liquidity-evidence-from-panel-of-exchange-traded-funds.htm
+
+# 17. Koepke & Mohammed (2024 / IMF WP 20/171) — Capital Flow Data: Guide for Empirical Analysis & Real-Time Tracking
+https://www.imf.org/-/media/Files/Publications/WP/2020/English/wpiea2020171-print-pdf.ashx
+https://onlinelibrary.wiley.com/doi/full/10.1002/ijfe.2687
